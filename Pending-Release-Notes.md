@@ -7,7 +7,7 @@
 -
 ## Bug Fixes
  * When installing plugins, the installer no longer tries to extract documentation from the underlying libraries (a process which usually failed).  This makes plugin installation much faster, more stable, and requires less disk space.
- * If an incompatible resource was used on an unsupported platform (such as a `file` resource on `aws`), under some circumstances a stackstace error could result. This has been improved to capture the error and.... (@rdavis)? 
+ * Properly handles and reports situations where resources are used in transports that are mutually incompatible (eg, using a `file` resource on the `aws` transport).
 
 -
 ## Backward Incompatibilities
