@@ -5,8 +5,7 @@
 ## Improvements
 
 * Which Way?: Relative path support added for specifying a path to a profile in a Git repo.
-* What a Gem: Permits plugin to be located in a path with a git reference.
-* Less Comparison: `inspec version` no longer checks and reports against rubygems.org versions.
+* Compare Less: `inspec version` no longer checks and reports against rubygems.org versions.
 
 ## Bug Fixes
 
