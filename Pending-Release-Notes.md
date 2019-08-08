@@ -5,5 +5,6 @@
 -
 ## Bug Fixes
 - Looks like we had some syntax errors in our examples in the documentation for the `wmi` resource, which Jeff Brimager pointed out - a few commas later and all is well!
+- On MacOS, the `group` resource was not working correctly (it under-reported membership). That's been fixed, so if you're on Mac, you are are a `staff` member. Congratulations!
 ## Backward Incompatibilities
 -
