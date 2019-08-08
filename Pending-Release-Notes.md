@@ -8,4 +8,4 @@
 - And another typo in the umask example - pluralization matters.
 - On MacOS, the `group` resource was not working correctly (it under-reported membership). That's been fixed, so if you're on Mac, you are are a `staff` member. Congratulations!
 ## Backward Incompatibilities
--
+- We've dropped support for SuSE Linux 11, which was EOL'd March 31 2019.
