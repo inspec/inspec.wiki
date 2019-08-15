@@ -12,4 +12,4 @@
 
 - No Longer Available: We have dropped support for SuSE Linux 11, which was EOL'd as of March 31, 2019.
 
-- The `inspec-core` gem (a distribution with fewer dependencies and no need for compilers) will no longer include WinRM functionality. If you need it, install the `train-winrm` gem. Note however, that winrm support requires a compiler to install.
+- The `inspec-core` gem (a distribution with fewer dependencies and no need for compilers) will no longer include WinRM functionality. If you need it, install the `train-winrm` gem. Note however, that winrm support requires a compiler to install. This change does not impact most users of Chef InSpec, only those who use the specialized `inspec-core` version.
