@@ -2,7 +2,7 @@
 
 - A new resource for managing Postfix mail transfer agent configurations is now available. All Postfix config settings are exposed through the resource. Thanks to [@dmgasper](https://github.com/dmgasper) for this!
 - InSpec now is ready to accept the `input` option from the audit cookbook and the kitchen-inspec plugin. Another step on the journey of renaming 'attributes' to 'inputs'! You can use this immediately with kitchen-inspec, and stay tuned for the audit cookbook!
-- InSpec and Train plugins may now store configuration data in the user configuration file at `~/.inspec/config.json`. This allows plugins to store things like authentication tokens, service discovery addresses, or other information in one place. Plugins are not *required* to use this, but it is one option.
+- InSpec and Train plugins may now store configuration data in the user configuration file at `~/.inspec/config.json`. This allows plugins to store things like authentication tokens, service discovery addresses, or other information in one place. Plugins are not *required* to use the configuration file, but it is one option.
 
 
 ## Improvements
