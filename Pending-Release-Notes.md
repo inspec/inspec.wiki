@@ -4,6 +4,7 @@
 - InSpec now is ready to accept the `input` option from the audit cookbook and the kitchen-inspec plugin. Another step on the journey of renaming 'attributes' to 'inputs'!
 
 ## Improvements
+- The `inspec plugin list` command saw a near-complete overhaul. We fixed the table format, modified the output to include plugins that are included with the InSpec system, added CLI options to choose which kinds of plugins to list, fixed a bug in which installed plugins usually did not display their version, and fixed a couple of obscure bugs.  
 - The `inspec check` command will now issue a warning if the `inspec_version` constraint listed in the profile metadata cannot be satisfied by the current version of InSpec being used to perform the check
 
 ## Bug Fixes
