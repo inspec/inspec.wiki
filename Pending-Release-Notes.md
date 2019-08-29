@@ -10,7 +10,7 @@
 - Check It Out!: We improved the output of inspec plugin list: 
     - The output is now in a table format and includes built-in plugins
     - Installed plugins now display their versions
-    - Now you can filter which plugins to list via new CLI options
+    - Filter which plugins to list via new CLI options
     - See `inspec plugin list -h` for more information
 - Heads Up: The `inspec` check command will now issue a warning if the `inspec_version` constraint in a profile cannot be satisfied by the current version of InSpec running it.
 
