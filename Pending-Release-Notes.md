@@ -1,6 +1,6 @@
 ## New Features
 
-- The `sys_info` resource now supports ip_address, fqdn, and domain, and short options to give version of the hostname.
+- The `sys_info` resource now supports `ip_address`, `fqdn`, `domain`, and `short` options when giving a version of the hostname.
 
 ## Improvements
 
@@ -9,7 +9,7 @@
 
 ## Bug Fixes
 
-- We fixed a bug on the sys_info, etc_hosts, and several other resources, which would cause a `ConversionError` stacktrace when used in a `describe` block. This bug would not occur when used as an information gathering call, such as `sys_info.manufacturer`.
+- We fixed a bug on `sys_info`, `etc_hosts`, and several other resources, which would cause a `ConversionError` stacktrace when used in a `describe` block. This bug would not occur when used as an information gathering call, such as `sys_info.manufacturer`.
 - The `apt` resource could emit a noisy warning about using the `=~` operator on FalseClass under certain circumstances, but we fixed this.
 
 ## Backward Incompatibilities
