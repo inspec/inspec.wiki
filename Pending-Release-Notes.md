@@ -1,8 +1,5 @@
 ## New Features
 
-- Added MVP/Beta of Waivers added to InSpec [emph beta and looking for feedback]
-  - Input File & CLI [data format is just an input] `--waiver-file=input-files`
-  - Added additional waiver data to the JSON report for consumption by automate.
 - The `sys_info` resource now supports `ip_address`, `fqdn`, `domain`, and `short` options when giving a version of the hostname.
 
 ## Improvements
