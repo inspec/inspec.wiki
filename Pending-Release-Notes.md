@@ -19,3 +19,6 @@
 ## Backward Incompatibilities
 
 -
+
+### By the way...
+If you have not seen it already, we recently released a beta for our new InSpec input plug-in for HashiCorp Vault. Feel free to check it out and give us feedback on it (or better yet, start jumping in and contributing with us on it) here: https://github.com/inspec/inspec-vault
