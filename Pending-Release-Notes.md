@@ -15,6 +15,7 @@
 - Fixed encoding issues with JSON reporter + .tar.gz profiles
 - Fixed for postfix_conf when using a non-standard config location
 - Refactored activator plugin to be more idiomatic.
+- Fixed quoting issues with the `mssql_session` resource.
 
 ## Backward Incompatibilities
 
