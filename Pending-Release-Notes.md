@@ -2,9 +2,7 @@
 
 - Choice: The `sys_info` resource now supports `ip_address`, `fqdn`, `domain`, and `short` options when giving a version of the hostname.
 - Boom!: We have released our beta Chef InSpec plug-in for HashiCorp Vault. Check it out in our [inspec-vault GitHub repo]( https://github.com/inspec/inspec-vault) and let us know what you think -- or better yet, start jumping in and contributing with us on it.
-- Also: Waivers, our new beta feature, was added to InSpec! Waivers allows you to better manage compliance failures. We would love to hear your feedback on this! See our documentation for more details.
-    - Both Chef Inputs and the CLI command `--waiver-file=input-files` can be used to manage Waivers.
-    - We added additional waiver data to the JSON report for consumption by Chef Automate.
+- Also: Waivers, our new beta feature, was added to InSpec! Waivers allows you to better manage compliance failures. We would love to hear your feedback on this! See our [documentation](https://www.inspec.io/docs/reference/waivers/) for more details.
 
 ## Improvements
 
