@@ -16,7 +16,6 @@
 - Locating: Improved how the `postfix_conf` resource handles a non-standard config location.
 - Remake: Refactored activator plugin to be more idiomatic.
 - Excerpt: Resolved quoting issues with the `mssql_session` resource.
+- Loaded: Fixed Plugin loader to fall back to checking for inspec-core if inspec not found and to fail gracefully otherwise.
 
-## By the way...
 
-We have released our beta InSpec plug-in for HashiCorp Vault. Check it out in our [inspec-vault GitHub repo]( https://github.com/inspec/inspec-vault) and let us know what you think -- or better yet, start jumping in and contributing with us on it.
