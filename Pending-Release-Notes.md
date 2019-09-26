@@ -16,6 +16,6 @@
 - Locating: Improved how the `postfix_conf` resource handles a non-standard config location.
 - Remake: Refactored activator plugin to be more idiomatic.
 - Excerpt: Resolved quoting issues with the `mssql_session` resource.
-- Loaded: Fixed Plugin loader to fall back to checking for inspec-core if inspec not found and to fail gracefully otherwise.
+- Loaded: Fixed Plugin loader to check for `inspec-core` if `inspec` not found, and to fail gracefully otherwise.
 
 
