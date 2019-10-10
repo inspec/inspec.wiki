@@ -1,6 +1,6 @@
 ## New Features
 
--
+- You can now mark controls as being administratively expected to fail - we call this "[waivers](https://www.inspec.io/docs/reference/waivers/)". 
 
 ## Improvements
 
