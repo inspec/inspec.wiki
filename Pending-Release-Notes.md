@@ -5,6 +5,7 @@
 ## Improvements
 
 - What Do You Call...?: The `interface` resource now has a `name` property.
+- Dazed and Conf-user-ed: Expanded user resource to include the `passwordage`, `maxbadpasswords`, and `badpasswordattempts` properties on windows. (https://github.com/inspec/inspec/issues/4452)
 
 ## Bug Fixes
 
