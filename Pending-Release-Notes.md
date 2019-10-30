@@ -14,7 +14,10 @@
 - Fixed TarProvider when the tarball has empty files in it.
 - Rescued SystemStackError to make errors during inspec check/archive graceful.
 - Fixed hamburger and unclickable download buttons / search boxen.
-- Fixed parsing yum output on centos8.
+- FIXME!!!! Fixed parsing yum output on centos8. !!!!FIXME (this is still broken. https://github.com/inspec/inspec/pull/4568)
+- iis_app_pool better handling of non-existent pools.
+- Fix filesystem resource when device has long name.
+- Add #to_s to etc_hosts_allow, and add tests.
 
 ## Backward Incompatibilities
 -
