@@ -10,14 +10,4 @@
 
 If you need to update the website follow these steps:
 
-1. `cd www`
-1. `BUNDLE_GEMFILE=./Gemfile bundle install`
-1. `bundle exec rake www` - this will take a few minutes to rebuild the tutorial and all the site content. Do not type `yes` to proceed!
-1. When prompted whether to proceed, validate the built site:
-    * Open another terminal window and cd into the InSpec project directory.
-    * Run: `ruby -run -e httpd . -p 8000`
-    * Open a browser to http://localhost:8000 and spot-check the website:
-      * Verify the "resources" section is alphabetized and that resources are rendering correctly
-      * Verify that `http://localhost:8000/tutorial.html` is functional (Note: clicking `Try the Demo` does not work at this time)
-    * `Control-c` to stop the local web server after validating the site content.
-1. In the original terminal window, press `y` to release.
+1. `cd www && bundle && bundle exec rake`
