@@ -1,5 +1,5 @@
 ## New Features
--
+- Read SSL certificate contents from files or content you provide #4845 (@frezbo)
 ## Improvements
 -
 ## Bug Fixes
