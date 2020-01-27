@@ -5,5 +5,6 @@
 -
 ## Bug Fixes
 - Correct the name of the option `--winrm-basic-auth-only` to match that provided by train #4834 (thanks @shawnifoley!)
+- Fixed a bug involving a missing quoted in `oracledb_session` (#4852) - thanks @miah!
 ## Backward Incompatibilities
 -
