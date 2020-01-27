@@ -1,5 +1,6 @@
 ## New Features
 - Read SSL certificate contents from files or content you provide #4845 (@frezbo)
+- MacOS packaging now supports notarization process (@jonsmorrow)
 ## Improvements
 -
 ## Bug Fixes
