@@ -1,7 +1,7 @@
 ## New Features
 
 - Read SSL certificate contents from files or the content that you provide. Thank you to [@frezbo](https://github.com/frezbo) for this new feature!
-- The `archive` command now has an `--airgap` mode, which allows it to re-package archives that have remote dependencies without failing due to trying to re-fetch them. 
+- The `archive` command includes an `--airgap` mode, which allows it to re-package archives with remote dependencies and not fail.
 - Improve your resource debugging experience with the new `--inspect` option for the `inspec shell` command.
 - The `service` resource features new support for yocto-based linux distributions. Thank you to [@michaellihs](https://github.com/michaellihs) for this addition!
 - The `package` resource now includes support for FreeBSD. Thank you to [@fzipi](https://github.com/fzipi) for this work!
