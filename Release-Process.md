@@ -5,7 +5,7 @@
 
 start with:
 ```
-hub pr list -s "merged" -b "master" -f "%mI %t (%au %i)%n" -L <#PRs> | sort
+hub pr list -s "merged" -b "master" -f "%mI %t (%au %i)%n" -L ### | sort
 ```
 
 * When the release is ready to go out, go into slack and execute:
