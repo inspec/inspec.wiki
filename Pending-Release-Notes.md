@@ -1,6 +1,6 @@
 ## New Features
 
-- Clark Kent: New `html2` reporter now available! The `html2` reporter shows all the data from your Chef InSpec run and even allows you to customize your report formatting with custom JavaScript and CSS options! At a later date, the `html2` reporter will replace the current rspec-based `html` reporter.
+- Clark Kent: New `html2` reporter now available! The `html2` reporter shows all the data from your Chef InSpec run and even allows you to customize your report formatting with custom JavaScript and CSS options. At a later date, the `html2` reporter will replace the current rspec-based `html` reporter.
 ## Improvements
 
 - Check It Out!: The `interface` resource features several improvements:
