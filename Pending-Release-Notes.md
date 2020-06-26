@@ -1,11 +1,14 @@
 ## New Features
-- New `html2` reporter to replace the current rspec-based `html` reporter. The `html2` reporter shows you all the data from your InSpec run and even allows you to configure custom JS and css files to render the report with! (https://github.com/inspec/inspec/pull/5045)
+
+- Clark Kent: New `html2` reporter replaces the current rspec-based `html` reporter. The `html2` reporter shows all the data from your Chef InSpec run and even allows you to customize your report formatting with custom JavaScript and CSS options!
+
 ## Improvements
-- Several improvements have been made to the `interface` resource: (https://github.com/inspec/inspec/pull/5036)
-  - The resource is now supported for MacOS/BSD
-  - The resource now has a pluralised `interfaces` to query multiple interfaces.
-  - New `ipv4_address` and `ipv6_address` properties will return the primary IP address for an interface.
+
+- Check It Out!: The `interface` resource features several improvements:
+    - The resource supports macOS and FreeBSD
+    - The resource includes a pluralized `interfaces` to query multiple interfaces
+    - New `ipv4_address` and `ipv6_address` properties return the primary IP address for an interface
+
 ## Bug Fixes
-- Fixed a performance issue when targeting hosts over ssh where InSpec was re-opening a new ssh connection for each command sent to the target. (https://github.com/inspec/train/pull/613) 
-## Backward Incompatibilities
--
+
+- Better Performance: Chef InSpec no longer reopens a new SSH connection for each command when targeting hosts over SSH.
