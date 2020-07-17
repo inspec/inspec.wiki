@@ -1,9 +1,13 @@
 ## New Features
-- When a runtime error occurs while loading a profile, instead of immediately terminating InSpec now reports the profile as "failed". https://github.com/inspec/inspec/pull/5128
+
+- Chef InSpec reports the profile as "failed" instead of immediately terminating when a runtime error occurs during loading.
+([#5128](https://github.com/inspec/inspec/pull/5128))
+
 ## Improvements
-- Updated the service resource in preparation of the coming macOS 11 Big Sur release https://github.com/inspec/inspec/pull/5130
+
+- The `service` resource features an update in preparation for the macOS Big Sur 11 release. ([#5130](https://github.com/inspec/inspec/pull/5130))
+
 ## Bug Fixes
-- Fixed a bug where having the `=` character in a CLI input would truncate the value passed to InSpec https://github.com/inspec/inspec/pull/5135
-- In the `apt` resource, when parsing lists, ensured we skip unsupported `apt-cdrom` repos https://github.com/inspec/inspec/pull/5138
-## Backward Incompatibilities
--
+
+- The `=` character's presence in a CLI input no longer truncates the value passed to Chef InSpec. ([#5135](https://github.com/inspec/inspec/pull/5135))
+- The `apt` resource skips unsupported `apt-cdrom` repositories when parsing lists. ([#5138](https://github.com/inspec/inspec/pull/5138))
