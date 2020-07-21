@@ -1,3 +1,3 @@
 ## Bug Fixes
 
-- Fixed an issue in the `chef/inspec` Habitat builds for Linux where InSpec would execute with a `PATH` that included build dependency directories (https://github.com/inspec/inspec/pull/5148)
+- Chef InSpec's Chef Habitat builds for Linux no longer executes with a `PATH` that includes build dependency directories. ([#5148](https://github.com/inspec/inspec/pull/5148))
