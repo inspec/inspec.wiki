@@ -1,7 +1,7 @@
 ## New Features
 
 - Shiny: Check out the new `windows_firewall` and `windows_firewall_rule` resources! ([#4979](https://github.com/inspec/inspec/pull/4979))
-- New Factor: New `junit2` reporter is now available! The `junit2` reporter shows the standard JUnit spec in XML format, and is recommended for all new users of JUnit. ([#5085](https://github.com/inspec/inspec/pull/5085))
+- New Factor: New `junit2` reporter is now available! The `junit2` reporter shows the standard JUnit specification in XML format, and is recommended for all new users of JUnit. ([#5085](https://github.com/inspec/inspec/pull/5085))
 - In Progress: We added a test in preparation for the macOS Big Sur (11.0) beta release. ([#5217](https://github.com/inspec/inspec/pull/5217))
 
 ## Improvements
