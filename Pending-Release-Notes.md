@@ -1,12 +1,19 @@
 ## New Features
-- New resources for `windows_firewall` and `windows_firewall_rule` have been added https://github.com/inspec/inspec/pull/4979
-- We have begun testing against MacOS 11 betas, in order to be 100% ready for its release https://github.com/inspec/inspec/pull/5217
+
+- Shiny: Check out the new `windows_firewall` and `windows_firewall_rule` resources! ([4979](https://github.com/inspec/inspec/pull/4979))
+- In Progress: We added a test in preparation for the macOS Big Sur (11.0) beta release. ([5217](https://github.com/inspec/inspec/pull/5217))
+
 ## Improvements
-- The JUnit Reporter internally has been converted to a plugin. Nothing about using the JUnit Reporter has changed (but it's a great example of a plugin if you wanted to build your own!) https://github.com/inspec/inspec/pull/5084
-- More robust Darwin detection has now been included internally https://github.com/inspec/inspec/pull/5175
-- Unused dependencies have been removed and the gem no longer ships with the README, making InSpec more lightweight https://github.com/inspec/inspec/pull/5201 && https://github.com/inspec/inspec/pull/5203 && https://github.com/inspec/inspec/pull/5202
-- Omnibus builds have been bumped to Ruby 2.6.6 for improved security https://github.com/inspec/inspec/pull/5198/files
+
+- Revision: We converted the `junit` reporter into a plugin. Nothing changed about using the `junit` reporter, but it's a great example of a plugin if you want to build your own! ([5084](https://github.com/inspec/inspec/pull/5084))
+- Better Finding: Experience more robust Darwin operating system detection. ([5175](https://github.com/inspec/inspec/pull/5175))
+- Lighter: We removed unused dependencies and the `inspec` gem no longer ships with the readme file. ([5201](https://github.com/inspec/inspec/pull/5201), [5203](https://github.com/inspec/inspec/pull/5203), and [5202](https://github.com/inspec/inspec/pull/5202))
+- Upgrade: Omnibus builds now use Ruby 2.6.6 for improved security. ([5198](https://github.com/inspec/inspec/pull/5198))
+
 ## Bug Fixes
-- A recent feature introduced an unexpected bug around `mysql_session` `stdout`, that is now fixed https://github.com/inspec/inspec/pull/5219
+
+- Restored: The `mysql_session` resource works again with `stdout`, `stderr`, and `exit_status` parameters. ([5219](https://github.com/inspec/inspec/pull/5219))
+
 ## Backward Incompatibilities
-- We no longer build packages for EOL Debian 8 https://github.com/inspec/inspec/pull/5197
+
+- Reminder: We no longer build packages for Debian 8 as it is considered end-of-life. ([5197](https://github.com/inspec/inspec/pull/5197))
