@@ -1,14 +1,14 @@
 ## New Features
-- We implemented a mechanism to mark inputs as `sensitive: true`, replacing their values with "***" https://github.com/inspec/inspec/pull/5054
-- We created a CLI option `--no-diff` to suppress Diff output for textual tests https://github.com/inspec/inspec/pull/5054
-- We put together a CLI option `--sort_results_by=none|control|file|random` to control order of controls in output (not execution order) https://github.com/inspec/inspec/pull/5054
-- You can now disable caching of inputs with `cache_inputs: true` https://github.com/inspec/inspec/pull/5211
+
+- Discretion: A mechanism marks inputs as `sensitive: true` and replaces their values with "***". ([#5054](https://github.com/inspec/inspec/pull/5054))
+- Cut the Chatter: Use the `--no-diff` CLI option to suppress diff output for textual tests. ([#5054](https://github.com/inspec/inspec/pull/5054))
+- Sorted: Control the order of controls in output, but not execution order, with the `--sort_results_by=none|control|file|random` CLI option. ([#5054](https://github.com/inspec/inspec/pull/5054))
+- Test Better: Disable caching of inputs with a `cache_inputs: true` setting. ([#5211](https://github.com/inspec/inspec/pull/5211))
 
 ## Improvements
-- `postgres_session` now allows custom ports with `postgres_session('username', 'password', 'host', 'port')` (the default is `5432`) https://github.com/inspec/inspec/pull/5185
+
+- Port Access: `postgres_session` allows for custom ports in the `postgres_session('username', 'password', 'host', 'port')` command. ([#5185](https://github.com/inspec/inspec/pull/5185))
 
 ## Bug Fixes
-- On some linux systems the output of `ps` could be truncated. This may happen when output widths are undefined. This truncation edge-case has been fixed. https://github.com/inspec/inspec/pull/5232
 
-## Backward Incompatibilities
-- 
+- Unabridged: Addressed a `ps` output truncation edge case related to undefined output widths for some Linux systems. ([#5232](https://github.com/inspec/inspec/pull/5232))
