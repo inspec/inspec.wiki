@@ -1,7 +1,7 @@
 ## New Features
 -
 ## Improvements
--
+- The `parse_config` resource now accepts `[ ]` characters to allow you to access settings that contain dots. Thanks rgeissert! ([#5252](https://github.com/inspec/inspec/pull/5252))
 ## Bug Fixes
 -
 ## Backward Incompatibilities
