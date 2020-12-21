@@ -3,6 +3,7 @@
 ## Improvements
 - The `parse_config` resource now accepts `[ ]` characters to allow you to access settings that contain dots. Thanks rgeissert! ([#5252](https://github.com/inspec/inspec/pull/5252))
 - The gemspec now allows use with Ruby 3.0, opening the way for future testing ([#5357](https://github.com/inspec/inspec/pull/5357))
+- Updated RSpec dependency to 3.10 ([#5342](https://github.com/inspec/inspec/pull/5342))
 ## Bug Fixes
 - Replace mentions of ChefDk with Chef Workstation in docs ([#5352](https://github.com/inspec/inspec/pull/5352))
 ## Backward Incompatibilities
