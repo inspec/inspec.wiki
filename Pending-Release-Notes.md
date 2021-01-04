@@ -1,11 +1,10 @@
-## New Features
--
 ## Improvements
-- The `parse_config` resource now accepts `[ ]` characters to allow you to access settings that contain dots. Thanks [@rgeissert](https://github.com/rgeissert)! ([#5252](https://github.com/inspec/inspec/pull/5252))
-- The gemspec now allows use with Ruby 3.0, opening the way for future testing ([#5357](https://github.com/inspec/inspec/pull/5357))
-- Updated RSpec dependency to 3.10 ([#5342](https://github.com/inspec/inspec/pull/5342))
-- With the `sqlcmd` utility now being available on MacOS and Linux, the `mssql_session` resource platform support has been expanded to include those platforms. Thanks [@kclinden](https://github.com/kclinden)! ([#5366](https://github.com/inspec/inspec/pull/5366))
-## Bug Fixes
-- Replace mentions of ChefDk with Chef Workstation in docs ([#5352](https://github.com/inspec/inspec/pull/5352))
+
+- The `parse_config` resource now accepts `[` and `]` characters, which allows access to settings that contain dots. Thanks [@rgeissert](https://github.com/rgeissert)! ([#5252](https://github.com/inspec/inspec/pull/5252))
+- The gemspec allows for Ruby 3.0 use and opens the way for future testing. ([#5357](https://github.com/inspec/inspec/pull/5357))
+- Updated the RSpec dependency to version 3.10. ([#5342](https://github.com/inspec/inspec/pull/5342))
+- The `mssql_session` resource expands its platform support to include macOS and Linux since the `sqlcmd` utility is now available on those platforms. Thanks [@kclinden](https://github.com/kclinden)! ([#5366](https://github.com/inspec/inspec/pull/5366))
+
 ## Backward Incompatibilities
-- Removed MacOS 10.13 from the build matrix ([#5311](https://github.com/inspec/inspec/pull/5311))
+
+- macOS 10.13 is no longer a supported platform for Chef InSpec. ([#5311](https://github.com/inspec/inspec/pull/5311))
