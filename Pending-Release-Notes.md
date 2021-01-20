@@ -3,6 +3,6 @@
 ## Improvements
 - Add windows as a supported platform for ssh_config - thanks [@rgeissert](https://github.com/rgeissert)! ([#5288](https://github.com/inspec/inspec/pull/5288))
 ## Bug Fixes
--
+- Unconditionally require Thor ([#5388](https://github.com/inspec/inspec/pull/5388))
 ## Backward Incompatibilities
 -
