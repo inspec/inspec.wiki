@@ -1,5 +1,5 @@
 ## New Features
--
+- You may now directly refer to settings in the `nginx_conf` resource using the `its` syntax - thanks [@rgeissert](https://github.com/rgeissert)! ([#5285](https://github.com/inspec/inspec/pull/5285))
 ## Improvements
 -
 ## Bug Fixes
