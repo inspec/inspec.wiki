@@ -2,6 +2,7 @@
 -
 ## Improvements
 - Add metadata to each page in docs.chef.io/inspec, update Edit on GitHub links ([#5406](https://github.com/inspec/inspec/pull/5406))
+- Document the json-automate reporter ([#5408](https://github.com/inspec/inspec/pull/5408))
 ## Bug Fixes
 - Fix two dead links in documentation ([#5399](https://github.com/inspec/inspec/pull/5399))
 - Fix another link ([#5407](https://github.com/inspec/inspec/pull/5407))
