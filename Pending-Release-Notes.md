@@ -8,5 +8,6 @@
 - Fix another link ([#5407](https://github.com/inspec/inspec/pull/5407))
 - Update homebrew install instructions ([#5403](https://github.com/inspec/inspec/pull/5403))
 - Fix `skip_control` to work on deeply nested profiles ([#5411](https://github.com/inspec/inspec/pull/5411))
+- Use first value of repeated settings in ssh_config and sshd_config ([#5414](http://github.com/inspec/inspec/pull/5414))
 ## Backward Incompatibilities
 -
