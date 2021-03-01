@@ -4,5 +4,6 @@
 -
 ## Bug Fixes
 - Fix `crontab` resource when passing username on AIX ([#5418](https://github.com/inspec/inspec/pull/5418))
+- Add git to Docker build ([#5420](https://github.com/inspec/inspec/pull/5420))
 ## Backward Incompatibilities
 -
