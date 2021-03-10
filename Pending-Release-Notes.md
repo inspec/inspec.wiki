@@ -1,5 +1,5 @@
 ## New Features
--
+- Add option to filter empty profiles from report ([#5425](https://github.com/inspec/inspec/pull/5425))
 ## Improvements
 - Clarify include matcher docs on crontab resource ([#5419](https://github.com/inspec/inspec/pull/5419))
 ## Bug Fixes
