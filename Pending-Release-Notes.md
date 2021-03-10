@@ -7,4 +7,4 @@
 - Add git to Docker build ([#5420](https://github.com/inspec/inspec/pull/5420))
 - Fix backtrace when using `cmp` to compare with `nil` ([#5427](https://github.com/inspec/inspec/pull/5427))
 ## Backward Incompatibilities
--
+- Update README to add note about Ruby 2.5 support ([#5424](https://github.com/inspec/inspec/pull/5424))
