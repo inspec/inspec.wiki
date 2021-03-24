@@ -1,11 +1,13 @@
 ## New Features
-- Move Passthrough Config from Automate to JSON Reporter ([#5430](https://github.com/inspec/inspec/pull/5430))
-## Improvements
--
+
+- The JSON metadata pass through configuration has been moved from the Automate reporter to the JSON Reporter ([#5430](https://github.com/inspec/inspec/pull/5430))
+
 ## Bug Fixes
-- Add quotation around `-name` option for `apt` resource to work properly with `zsh` ([#5437](https://github.com/inspec/inspec/pull/5437))
-- Fix for `--controls` option not working as expected ([#5434](https://github.com/inspec/inspec/pull/5434))
-- Updates profile init for cloud platforms to use `inputs` instead of `attributes` ([#5435](https://github.com/inspec/inspec/pull/5435))
-- Fetch profiles via `git` when the default branch is not named `master` ([#5438](https://github.com/inspec/inspec/pull/5438))
-## Backward Incompatibilities
--
+
+- The apt resource now correctly fetches all package repositories using the `-name` flag in an environment where ZSH is the user's default shell.  ([#5437](https://github.com/inspec/inspec/pull/5437))
+
+- The `--controls` option in `inspec exec` now correctly filters the controls by name. ([#5434](https://github.com/inspec/inspec/pull/5434))
+
+- Updates how InSpec profiles are created with GCP or AWS providers so they use `inputs` instead of `attributes`. ([#5435](https://github.com/inspec/inspec/pull/5435))
+
+- `inspec exec` will now fetch profiles via Git regardless of the name of default branch. ([#5438](https://github.com/inspec/inspec/pull/5438))
