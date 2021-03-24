@@ -1,6 +1,7 @@
 ## New Features
 
 - The JSON metadata pass through configuration has been moved from the Automate reporter to the JSON Reporter ([#5430](https://github.com/inspec/inspec/pull/5430))
+- MacOS packages are now built for the `arm` architecture (M1 chipset) ([#5432](https://github.com/inspec/inspec/pull/5432))
 
 ## Bug Fixes
 
