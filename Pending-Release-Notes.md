@@ -1,10 +1,11 @@
 ## New Features
-- Add timeout option to command resource ([#5443](https://github.com/inspec/inspec/pull/5443))
-- Add --docker-url CLI option ([#5445](https://github.com/inspec/inspec/pull/5445))
-- Add Docker for Windows support ([train #674](https://github.com/inspec/train/pull/674))
-## Improvements
-- Update inputs docs to remove erroneous mention of audit cookbook ([#5449](https://github.com/inspec/inspec/pull/5449))
+
+- Commands can now be set to timeout using the [command resource](https://docs.chef.io/inspec/resources/command/) or the [`--command-timeout`](https://docs.chef.io/inspec/cli/) option in the CLI. Commands timeout by default after one hour. ([#5443](https://github.com/inspec/inspec/pull/5443))
+- Added the [`--docker-url`](https://docs.chef.io/inspec/cli/) CLI option, which can be used to specify the URI to connect to the Docker Engine. ([#5445](https://github.com/inspec/inspec/pull/5445))
+- Added support for targeting Linux and Windows containers running on Docker Desktop for Windows. ([train #674](https://github.com/inspec/train/pull/674))
+
+
 ## Bug Fixes
-- Load Hash inputs consistently and access as Strings or Symbols ([#5446](https://github.com/inspec/inspec/pull/5446))
-## Backward Incompatibilities
--
+
+- Hash inputs will now be loaded consistently and accessed as strings or symbols. ([#5446](https://github.com/inspec/inspec/pull/5446))
+
