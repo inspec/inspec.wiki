@@ -1,9 +1,7 @@
 ## New Features
-- Optionally include controls source code in CLI reporter ([#5465](https://github.com/inspec/inspec/pull/5465))
-## Improvements
--
+
+- Added the new `--reporter-include-source` CLI option, which includes the source code of the controls in the output of the CLI reporter. ([#5465](https://github.com/inspec/inspec/pull/5465))
+
 ## Bug Fixes
-- Update postgres_ident_conf docs ([#5461](https://github.com/inspec/inspec/pull/5461))
-- Remove default of 3600 seconds for command timeout ([#5472](https://github.com/inspec/inspec/pull/5472))
-## Backward Incompatibilities
--
+
+- Removed the default of 3600 seconds for `--command-timeout` CLI option. ([#5472](https://github.com/inspec/inspec/pull/5472))
