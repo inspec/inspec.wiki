@@ -4,6 +4,6 @@
 ## Improvements
 -
 ## Bug Fixes
--
+- Switch to GNU timeout-based implementation of SSH timeouts (train [#679](https://github.com/inspec/train/pull/679))
 ## Backward Incompatibilities
 -
