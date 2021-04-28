@@ -8,5 +8,6 @@
 -
 ## Bug Fixes
 - Switch to GNU timeout-based implementation of SSH timeouts (train [#679](https://github.com/inspec/train/pull/679))
+- Fix for group resource when member does not exist ([#5470](https://github.com/inspec/inspec/pull/5470))
 ## Backward Incompatibilities
 -
