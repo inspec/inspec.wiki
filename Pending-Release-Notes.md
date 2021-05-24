@@ -1,6 +1,6 @@
 ## Bug Fixes
 
-We fixed two commands:
+CLI command fixes:
 
 - `inspec automate login --help` outputs the correct URL ([5529](https://github.com/inspec/inspec/pull/5529))
 - `inspec detect --no-color` returns are color-free ([#5530](https://github.com/inspec/inspec/pull/5530))
