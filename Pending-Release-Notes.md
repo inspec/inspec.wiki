@@ -2,6 +2,7 @@
 -
 ## Improvements
 - Update `inspec init plugin` command ([#5536](https://github.com/inspec/inspec/pull/5536))
+- Add Ubuntu to list of FIPS platforms ([#5533](https://github.com/inspec/inspec/pull/5533))
 ## Bug Fixes
 -
 ## Backward Incompatibilities
