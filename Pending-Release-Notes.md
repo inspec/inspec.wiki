@@ -6,4 +6,4 @@
 ## Bug Fixes
 - Fixed misinterpretation of the year in expiration dates in waiver files. ([#5586](https://github.com/inspec/inspec/pull/5586))
 ## Backward Incompatibilities
--
+- Revert inclusion of x25519 gem for SSH key exchange algorithm - causing segfaults. ([#5590](https://github.com/inspec/inspec/pull/5590))
