@@ -1,6 +1,7 @@
 ## New Features
 - Added support for Open Policy Agent: added resources `opa_cli` and `opa_api`. ([#5592](https://github.com/inspec/inspec/pull/5592))
 - Added `mongodb_session` resource and docs. ([#5572](https://github.com/inspec/inspec/pull/5572))
+- Added `--tags` option to CLI exec command to filter controls by tag. ([#5596](https://github.com/inspec/inspec/pull/5596))
 
 ## Improvements
 - The `mssql_session` resource now allows named connections by no longer forcing a port. ([#5584](https://github.com/inspec/inspec/pull/5584))
