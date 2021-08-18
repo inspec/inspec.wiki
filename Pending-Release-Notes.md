@@ -11,7 +11,7 @@
 
 ## Bug Fixes
 
-- Fixed a bug where the year in an expiration date was misinterpreted in waiver files. ([#5586](https://github.com/inspec/inspec/pull/5586))
+- Fixed a bug that caused the year in an expiration date to be misinterpreted in waiver files. ([#5586](https://github.com/inspec/inspec/pull/5586))
 
 ## Bug Fixes
 
