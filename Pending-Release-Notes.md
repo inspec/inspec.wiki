@@ -6,6 +6,7 @@
 
 ## Bug Fixes
 - Fix range based filtering in filter tables ([#5598](https://github.com/inspec/inspec/pull/5598))
+- Fix `apache_conf` issue when Server Root is not present in configuration ([#5601](https://github.com/inspec/inspec/pull/5601))
 
 ## Breaking Changes
 -
