@@ -1,6 +1,7 @@
 ## New Features
 
 ## Improvements
+- Add aliyun3 support to service resource ([#5578](https://github.com/inspec/inspec/pull/5578))
 
 ## Bug Fixes
 
