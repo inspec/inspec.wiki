@@ -2,6 +2,7 @@
 
 ## Improvements
 - Add aliyun3 support to service resource ([#5578](https://github.com/inspec/inspec/pull/5578))
+- Replace use of `wmic` from `security_identifier` resource as it will be deprecated soon ([#5636](https://github.com/inspec/inspec/pull/5636))
 
 ## Bug Fixes
 
