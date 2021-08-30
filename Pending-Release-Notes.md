@@ -3,6 +3,7 @@
 ## Improvements
 - Add aliyun3 support to service resource ([#5578](https://github.com/inspec/inspec/pull/5578))
 - Replace use of `wmic` from `security_identifier` resource as it will be deprecated soon ([#5636](https://github.com/inspec/inspec/pull/5636))
+- Adjust exit code to Normal when attempting to install a plugin that is already installed ([#5625](https://github.com/inspec/inspec/pull/5625))
 
 ## Bug Fixes
 
