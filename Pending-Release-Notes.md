@@ -11,5 +11,6 @@
 - Fixed `inspec --chef-license=accept` invocation to only show license accepted message and not show usage message ([#5609](https://github.com/inspec/inspec/pull/5609))
 - Fixed `postgres_session` error "Unable to connect to database" ([#5619](https://github.com/inspec/inspec/pull/5619))
 - Fixed merging of included conf and main conf params in `apache_conf` ([#5623](https://github.com/inspec/inspec/pull/5623))
+- Updated inspec-aws git url used when running `inspec init` to replace branch from `master` to `main` ([#5637](https://github.com/inspec/inspec/pull/5637))
 
 ## Backwards Incompatibilities
