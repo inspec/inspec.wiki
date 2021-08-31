@@ -14,6 +14,7 @@
 - Fixed `postgres_session` error "Unable to connect to database" ([#5619](https://github.com/inspec/inspec/pull/5619))
 - Fixed merging of included conf and main conf params in `apache_conf` ([#5623](https://github.com/inspec/inspec/pull/5623))
 - Updated inspec-aws git url used when running `inspec init` to replace branch from `master` to `main` ([#5637](https://github.com/inspec/inspec/pull/5637))
+- Changed `master` to `main` branch for `inspec-gcp` and `inspec-azure` repos ([#5642](https://github.com/inspec/inspec/pull/5642))
 - Fix for `security_policy` resource does not return array for local groups ([#5629](https://github.com/inspec/inspec/pull/5629))
 
 ## Backwards Incompatibilities
