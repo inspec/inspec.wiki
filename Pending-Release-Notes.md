@@ -17,5 +17,6 @@
 - Changed `master` to `main` branch for `inspec-gcp` and `inspec-azure` repos ([#5642](https://github.com/inspec/inspec/pull/5642))
 - Fix for `security_policy` resource does not return array for local groups ([#5629](https://github.com/inspec/inspec/pull/5629))
 - Fixed url fetcher when profile default git branch is not `master` ([#5638](https://github.com/inspec/inspec/pull/5638))
+- Fixed regression related to processing of certain formats of `tag` control metadata, related to `--tags` CLI option ([#5643](https://github.com/inspec/inspec/pull/5643))
 
 ## Backwards Incompatibilities
