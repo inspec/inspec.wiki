@@ -6,6 +6,7 @@
 - Added `chrony_conf` resource ([#5589](https://github.com/inspec/inspec/pull/5589))
 ## Improvements
 - Documented `inspec check --format` ([#5617](https://github.com/inspec/inspec/pull/5617))
+- Added missing CLI commands to web CLI documentation ([#5634](https://github.com/inspec/inspec/pull/5634))
 ## Bug Fixes
 -
 ## Backward Incompatibilities
