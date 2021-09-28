@@ -8,6 +8,7 @@
 ## Bug Fixes
 - Fixed --tags filter for dependent profiles ([#5657](https://github.com/inspec/inspec/pull/5657))
 - Fixed --controls filter for dependent profiles ([#5656](https://github.com/inspec/inspec/pull/5656))
+- Fixed `opa_cli` and `opa_api` resources being unable to verify empty result ([#5671](https://github.com/inspec/inspec/pull/5671))
 ## Breaking Changes
 -
 
