@@ -7,6 +7,7 @@
 - We now build packages for Debian 11, macos 12, and Windows 11/2022 ([#5675](https://github.com/inspec/inspec/pull/5675))
 ## Bug Fixes
 - Fixed --tags filter for dependent profiles ([#5657](https://github.com/inspec/inspec/pull/5657))
+- Fixed --controls filter for dependent profiles ([#5656](https://github.com/inspec/inspec/pull/5656))
 ## Breaking Changes
 -
 
