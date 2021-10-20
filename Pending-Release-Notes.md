@@ -5,5 +5,3 @@
 ## Bug Fixes
 - Resolved case-sensitivity issue for Windows `users` and `group` resources ([#5667](https://github.com/inspec/inspec/pull/5667))
 - Oracle db session resource fix - when invoking query using os user and db role ([#5702](https://github.com/inspec/inspec/pull/5702))
-## Breaking Changes
--
