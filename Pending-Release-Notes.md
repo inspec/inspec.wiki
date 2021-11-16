@@ -1,5 +1,5 @@
 ## New Features
--
+- Add Windows support for `http` resource ([#5697](https://github.com/inspec/inspec/pull/5697))
 ## Improvements
 -
 ## Bug Fixes
