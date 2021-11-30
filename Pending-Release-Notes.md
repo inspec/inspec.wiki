@@ -1,5 +1,5 @@
 ## New Features
--
+- Target support for Alpine Linux ([#5744](https://github.com/inspec/inspec/pull/5744))
 ## Improvements
 -
 ## Bug Fixes
