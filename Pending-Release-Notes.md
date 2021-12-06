@@ -1,5 +1,6 @@
 ## New Features
 - Target support for Alpine Linux ([#5744](https://github.com/inspec/inspec/pull/5744))
+- Added CLI option for executing profiles from private supermarkets ([#5749](https://github.com/inspec/inspec/pull/5749))
 ## Improvements
 -
 ## Bug Fixes
