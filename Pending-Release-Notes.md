@@ -7,5 +7,6 @@
 - Fixed FreeBSD enabled check substring edge-case on `service` resource ([#5606](https://github.com/inspec/inspec/pull/5606))
 - Fixed `ibmdb2_session` resource : Added double quotes around the query ([#5742](https://github.com/inspec/inspec/pull/5742))
 - Properly handle nil in query output for `oracledb_session` ([#5717](https://github.com/inspec/inspec/pull/5717))
+- Fixed Alpine packages list command to only list installed packages ([#5765](https://github.com/inspec/inspec/pull/5765))
 ## Backward Incompatibilities
 -
