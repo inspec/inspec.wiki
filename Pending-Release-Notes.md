@@ -4,6 +4,7 @@
 - Added a CLI option for executing profiles from private Supermarkets. ([#5749](https://github.com/inspec/inspec/pull/5749))
 - Added the ability to specify a proxy as a parameter in the `http` resource. ([#5757](https://github.com/inspec/inspec/pull/5757))
 - Added a CLI option to set an SSH configuration file path for SSH transport. ([#5759](https://github.com/inspec/inspec/pull/5759))
+- Added support for TLS 1.3 to the `ssl` resource. ([#5762](https://github.com/inspec/inspec/pull/5762))
 
 ## Bug Fixes
 
