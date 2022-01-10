@@ -8,4 +8,4 @@
 - 
 
 ## Breaking Changes
-- 
+- Drop testing support for EOL Ruby 2.5 ([#5783](https://github.com/inspec/inspec/pull/5783))
