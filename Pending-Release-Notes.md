@@ -1,5 +1,5 @@
 ## New Features
-- 
+- Added `timezone` resource ([#5758](https://github.com/inspec/inspec/pull/5758))
 
 ## Improvements
 - Added `esx` platform support for `bash` resource ([#5785](https://github.com/inspec/inspec/pull/5785))
