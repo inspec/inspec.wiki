@@ -3,6 +3,7 @@
 
 ## Improvements
 - Added `esx` platform support for `bash` resource ([#5785](https://github.com/inspec/inspec/pull/5785))
+- Added ability to check whether package is latest to `package` resource ([#5771](https://github.com/inspec/inspec/pull/5771))
 
 ## Bug Fixes
 - `mssql_session` fix: parsing multiline results ([#5776](https://github.com/inspec/inspec/pull/5776))
