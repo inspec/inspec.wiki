@@ -10,6 +10,7 @@
 ## Bug Fixes
 - `mssql_session` fix: parsing multiline results ([#5776](https://github.com/inspec/inspec/pull/5776))
 - Fixed an issue with the `package` resource when matching certain version numbers ([#5797](https://github.com/inspec/inspec/pull/5797))
+- Ensure that the CLI option `--insecure` works with dependent profiles loaded with self-signed SSL certificates ([#5799](https://github.com/inspec/inspec/pull/5799))
 
 ## Breaking Changes
 - Drop testing support for EOL Ruby 2.5 ([#5783](https://github.com/inspec/inspec/pull/5783))
