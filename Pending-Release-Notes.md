@@ -1,6 +1,6 @@
 ## New Features
 - Added `timezone` resource ([#5758](https://github.com/inspec/inspec/pull/5758))
-
+- Added `user_permissions` property and `be_inherited` matcher to the `registry_key` resource ([#5778](https://github.com/inspec/inspec/pull/5778))
 ## Improvements
 - Added `esx` platform support for `bash` resource ([#5785](https://github.com/inspec/inspec/pull/5785))
 - Added ability to check whether package is latest to `package` resource ([#5771](https://github.com/inspec/inspec/pull/5771))
