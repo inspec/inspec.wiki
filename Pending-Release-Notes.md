@@ -10,6 +10,7 @@
 - Added `esx` platform support to `bash` resource. ([#5785](https://github.com/inspec/inspec/pull/5785))
 - Added ability to check whether package is latest in `package` resource. ([#5771](https://github.com/inspec/inspec/pull/5771))
 - Added option to ignore rule comments in `ip_table` resource. ([#5777](https://github.com/inspec/inspec/pull/5777))
+- Simplify inheritance of core resources into custom resources ([#5816](https://github.com/inspec/inspec/pull/5816))
 
 ## Bug Fixes
 
