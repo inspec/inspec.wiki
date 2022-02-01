@@ -1,17 +1,22 @@
 ## New Features
-- Added `timezone` resource ([#5758](https://github.com/inspec/inspec/pull/5758))
-- Added `user_permissions` property and `be_inherited` matcher to the `registry_key` resource ([#5778](https://github.com/inspec/inspec/pull/5778))
+
+- Added `timezone` resource. ([#5758](https://github.com/inspec/inspec/pull/5758))
+- Added `user_permissions` property and `be_inherited` matcher to the `registry_key` resource. ([#5778](https://github.com/inspec/inspec/pull/5778))
 - Added `user_permissions` property and `be_inherited` matcher to the `file` resource for Windows.
 ([#5775](https://github.com/inspec/inspec/pull/5775))
+
 ## Improvements
-- Added `esx` platform support for `bash` resource ([#5785](https://github.com/inspec/inspec/pull/5785))
-- Added ability to check whether package is latest to `package` resource ([#5771](https://github.com/inspec/inspec/pull/5771))
-- Added option to ignore rule comments to `ip_table` resource ([#5777](https://github.com/inspec/inspec/pull/5777))
+
+- Added `esx` platform support to `bash` resource. ([#5785](https://github.com/inspec/inspec/pull/5785))
+- Added ability to check whether package is latest in `package` resource. ([#5771](https://github.com/inspec/inspec/pull/5771))
+- Added option to ignore rule comments in `ip_table` resource. ([#5777](https://github.com/inspec/inspec/pull/5777))
 
 ## Bug Fixes
-- `mssql_session` fix: parsing multiline results ([#5776](https://github.com/inspec/inspec/pull/5776))
-- Fixed an issue with the `package` resource when matching certain version numbers ([#5797](https://github.com/inspec/inspec/pull/5797))
-- Ensure that the CLI option `--insecure` works with dependent profiles loaded with self-signed SSL certificates ([#5799](https://github.com/inspec/inspec/pull/5799))
+
+- Fixed parsing of multiline results in `mssql_session` resource. ([#5776](https://github.com/inspec/inspec/pull/5776))
+- Fixed an issue with the `package` resource when matching certain version numbers. ([#5797](https://github.com/inspec/inspec/pull/5797))
+- Ensure that the CLI option `--insecure` works with dependent profiles loaded with self-signed SSL certificates. ([#5799](https://github.com/inspec/inspec/pull/5799))
 
 ## Breaking Changes
-- Drop testing support for EOL Ruby 2.5 ([#5783](https://github.com/inspec/inspec/pull/5783))
+
+- Drop testing support for EOL Ruby 2.5. ([#5783](https://github.com/inspec/inspec/pull/5783))
