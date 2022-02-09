@@ -4,6 +4,7 @@
 - Added `user_permissions` property and `be_inherited` matcher to the `registry_key` resource. ([#5778](https://github.com/inspec/inspec/pull/5778))
 - Added `user_permissions` property and `be_inherited` matcher to the `file` resource for Windows.
 ([#5775](https://github.com/inspec/inspec/pull/5775))
+- Added `kernel_parameters` resource. ([#5782](https://github.com/inspec/inspec/pull/5782))
 
 ## Improvements
 
