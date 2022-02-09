@@ -19,6 +19,7 @@
 - Fixed an issue with the `package` resource when matching certain version numbers. ([#5797](https://github.com/inspec/inspec/pull/5797))
 - Ensure that the CLI option `--insecure` works with dependent profiles loaded with self-signed SSL certificates. ([#5799](https://github.com/inspec/inspec/pull/5799))
 - Fixed `grub_conf` resource to capture non indented grub conf values. ([#5810](https://github.com/inspec/inspec/pull/5810))
+- Fixed `sestatus: command not found` error on Amazon Linux 2 ([#5828](https://github.com/inspec/inspec/pull/5828))
 
 ## Breaking Changes
 
