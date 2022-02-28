@@ -8,7 +8,7 @@
 
 ## Bug Fixes
 
-- 
+- Fixed `--no-diff` option when the message contains only one newline ([#5884](https://github.com/inspec/inspec/pull/5884))
 
 ## Breaking Changes
 
