@@ -21,6 +21,7 @@
 - Ensure that the CLI option `--insecure` works with dependent profiles loaded with self-signed SSL certificates. ([#5799](https://github.com/inspec/inspec/pull/5799))
 - Fixed `grub_conf` resource to capture non indented grub conf values. ([#5810](https://github.com/inspec/inspec/pull/5810))
 - Fixed `sestatus: command not found` error on Amazon Linux 2 ([#5828](https://github.com/inspec/inspec/pull/5828))
+- Fixed `--no-diff` option when the message contains only one newline ([#5884](https://github.com/inspec/inspec/pull/5884))
 
 ## Breaking Changes
 
