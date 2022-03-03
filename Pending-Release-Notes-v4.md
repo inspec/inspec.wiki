@@ -22,6 +22,7 @@
 - Fixed `grub_conf` resource to capture non indented grub conf values. ([#5810](https://github.com/inspec/inspec/pull/5810))
 - Fixed `sestatus: command not found` error on Amazon Linux 2 ([#5828](https://github.com/inspec/inspec/pull/5828))
 - Fixed `--no-diff` option when the message contains only one newline ([#5884](https://github.com/inspec/inspec/pull/5884))
+- Fixed the `inspec automate version` command to work properly ([#5893](https://github.com/inspec/inspec/pull/5893))
 
 ## Breaking Changes
 
