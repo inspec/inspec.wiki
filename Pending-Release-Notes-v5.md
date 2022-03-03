@@ -2,6 +2,7 @@
 
 - Enable SSL-based authentication over WinRM ([#5793](https://github.com/inspec/inspec/pull/5793))
 - Added `resource_id` property for resources in the base class, and added to JSON-based reporters ([#5875](https://github.com/inspec/inspec/pull/5875), [#5890](https://github.com/inspec/inspec/pull/5890))
+- Added `ipnat` resource ([#5883](https://github.com/inspec/inspec/pull/5883))
 
 ## Improvements
 
