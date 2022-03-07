@@ -4,6 +4,7 @@
 - Added `resource_id` property for resources in the base class, and added to JSON-based reporters ([#5875](https://github.com/inspec/inspec/pull/5875), [#5890](https://github.com/inspec/inspec/pull/5890))
 - Added `ipnat` resource ([#5883](https://github.com/inspec/inspec/pull/5883))
 - Added `ipfilter` resource ([#5880](https://github.com/inspec/inspec/pull/5880))
+- Added `progress-bar` real-time reporter ([#5863](https://github.com/inspec/inspec/pull/5863))
 
 ## Improvements
 
