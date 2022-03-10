@@ -7,6 +7,7 @@
 - Added `progress-bar` real-time reporter ([#5863](https://github.com/inspec/inspec/pull/5863))
 - Added ability to declare and install gem dependencies from profile metadata file ([#5871](https://github.com/inspec/inspec/pull/5871))
 - Added the `cron` resource, a compatibility alias for the `crontab` resource ([#5891](https://github.com/inspec/inspec/pull/5891))
+- Added a resource code generator, `inspec init resource` ([#5913](https://github.com/inspec/inspec/pull/5913))
 
 ## Improvements
 
