@@ -12,6 +12,7 @@
 ## Improvements
 
 - Added `target_id`, sourced from `train`, back to the reporter interface ([#5895](https://github.com/inspec/inspec/pull/5895))  
+- Added new properties and matchers to the `firewalld` resources ([#5597](https://github.com/inspec/inspec/pull/5597))
 
 ## Bug Fixes
 
