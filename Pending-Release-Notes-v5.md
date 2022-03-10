@@ -6,6 +6,7 @@
 - Added `ipfilter` resource ([#5880](https://github.com/inspec/inspec/pull/5880))
 - Added `progress-bar` real-time reporter ([#5863](https://github.com/inspec/inspec/pull/5863))
 - Added ability to declare and install gem dependencies from profile metadata file ([#5871](https://github.com/inspec/inspec/pull/5871))
+- Added the `cron` resource, a compatibility alias for the `crontab` resource ([#5891](https://github.com/inspec/inspec/pull/5891))
 
 ## Improvements
 
