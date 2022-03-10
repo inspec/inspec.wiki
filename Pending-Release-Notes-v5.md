@@ -5,6 +5,7 @@
 - Added `ipnat` resource ([#5883](https://github.com/inspec/inspec/pull/5883))
 - Added `ipfilter` resource ([#5880](https://github.com/inspec/inspec/pull/5880))
 - Added `progress-bar` real-time reporter ([#5863](https://github.com/inspec/inspec/pull/5863))
+- Added ability to declare and install gem dependencies from profile metadata file ([#5871](https://github.com/inspec/inspec/pull/5871))
 
 ## Improvements
 
