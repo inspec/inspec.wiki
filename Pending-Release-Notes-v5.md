@@ -23,3 +23,4 @@
 
 - InSpec is now based on Ruby 3. You may need to reinstall plugins and gem dependencies of plugins.
 - Removed legacy AWS and Azure resources from InSpec Core. Since 2018, active development on these resources has been on the resource packs, and these old versions were unmaintained. ([#5915](https://github.com/inspec/inspec/pull/5915)) 
+- Deprecated the `--target-id` CLI option. ([#5918](https://github.com/inspec/inspec/pull/5918)) 
