@@ -14,6 +14,7 @@
 - Added option to ignore rule comments in `ip_table` resource. ([#5777](https://github.com/inspec/inspec/pull/5777))
 - Simplify inheritance of core resources into custom resources ([#5816](https://github.com/inspec/inspec/pull/5816))
 - Added `target_id`, sourced from `train`, back to the reporter interface ([#5917](https://github.com/inspec/inspec/pull/5917))  
+- Added new properties and matchers to the `firewalld` resources ([#5919](https://github.com/inspec/inspec/pull/5919))
 
 ## Bug Fixes
 
