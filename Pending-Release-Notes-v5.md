@@ -13,6 +13,7 @@
 
 - Added `target_id`, sourced from `train`, back to the reporter interface ([#5895](https://github.com/inspec/inspec/pull/5895))  
 - Added new properties and matchers to the `firewalld` resources ([#5597](https://github.com/inspec/inspec/pull/5597))
+- Added `lazy_instance` option to FilterTable, allowing plural resource definitions to more conveniently access the resource instance when lazy-loading columns (#[5916](https://github.com/inspec/inspec/pull/5916))
 
 ## Bug Fixes
 
