@@ -15,11 +15,11 @@
 - Simplify inheritance of core resources into custom resources. ([#5816](https://github.com/inspec/inspec/pull/5816))
 - Added `target_id` sourced from `train` back to the reporter interface. ([#5917](https://github.com/inspec/inspec/pull/5917))  
 - Added new properties and matchers to the `firewalld` resources. ([#5919](https://github.com/inspec/inspec/pull/5919))
-- Added `lazy_instance` option to FilterTable, allowing plural resource definitions to more conveniently access the resource instance when lazy-loading columns. (#[5922](https://github.com/inspec/inspec/pull/5922))
+- Added `lazy_instance` option to `FilterTable`, allowing plural resource definitions to conveniently access the resource instances with the lazy-loading columns. (#[5922](https://github.com/inspec/inspec/pull/5922))
 
 ## Bug Fixes
 
-- Fixed parsing of multiline results in `mssql_session` resource. ([#5776](https://github.com/inspec/inspec/pull/5776))
+- Fixed parsing of multiline results in the `mssql_session` resource. ([#5776](https://github.com/inspec/inspec/pull/5776))
 - Fixed an issue with the `package` resource when matching certain version numbers. ([#5797](https://github.com/inspec/inspec/pull/5797))
 - Ensure that the CLI option, `--insecure` works with dependent profiles loaded with self-signed SSL certificates. ([#5799](https://github.com/inspec/inspec/pull/5799))
 - Fixed `grub_conf` resource to capture non-indented grub conf values. ([#5810](https://github.com/inspec/inspec/pull/5810))
