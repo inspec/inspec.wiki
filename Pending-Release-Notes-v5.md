@@ -4,6 +4,7 @@
 - Added `cgroup` resource ([#5935](https://github.com/inspec/inspec/pull/5935))
 ## Improvements
 - Added the ability to detect Kubernetes and Podman containers to the `virtualization` resource. ([#5796](https://github.com/inspec/inspec/pull/5796))
+- Description added to `inspec plugin list` and `search` commands. ([#5936](https://github.com/inspec/inspec/pull/5936))
 ## Bug Fixes
 - Fixed `postgres_session` resource to allow query errors to be tested rather than treated as control failures. #5937
 ## Backward Incompatibilities
