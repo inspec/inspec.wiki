@@ -5,6 +5,7 @@
 ## Improvements
 - Added the ability to detect Kubernetes and Podman containers to the `virtualization` resource. ([#5796](https://github.com/inspec/inspec/pull/5796))
 ## Bug Fixes
--
+- Fixed `postgres_session` resource to allow query errors to be tested rather than treated as control failures. #5937
 ## Backward Incompatibilities
+- Fixed `oracledb_session` resource when query has empty result. ([#5938](https://github.com/inspec/inspec/pull/5938))
 -
