@@ -3,6 +3,7 @@
 ## Improvements
 - Enhancements to output of progress-bar reporter ([#5966](https://github.com/inspec/inspec/pull/5956))
 - Enhanced `docker_container` resource with `have_volume` matcher ([#5944](https://github.com/inspec/inspec/pull/5944))
+- Enhanced `docker_image` resource with low-level "inspection" properties. ([#5945](https://github.com/inspec/inspec/pull/5945))
 ## Bug Fixes
 -
 ## Backward Incompatibilities
