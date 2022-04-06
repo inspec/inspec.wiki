@@ -4,6 +4,7 @@
 - Enhancements to output of progress-bar reporter ([#5966](https://github.com/inspec/inspec/pull/5956))
 - Enhanced `docker_container` resource with `have_volume` matcher ([#5944](https://github.com/inspec/inspec/pull/5944))
 - Enhanced `docker_image` resource with low-level "inspection" properties. ([#5945](https://github.com/inspec/inspec/pull/5945))
+- Enhanced `user` resource with new matchers and properties ([#5959](https://github.com/inspec/inspec/pull/5959))
 ## Bug Fixes
 - Fixed the `service` resource on BSD to ensure installed: true isn't always returned. ([#5948](https://github.com/inspec/inspec/pull/5948))
 ## Backward Incompatibilities
