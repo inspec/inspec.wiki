@@ -1,5 +1,6 @@
 ## New Features
-- Added mail alias resource ([#5961](https://github.com/inspec/inspec/pull/5961))
+- Added `mail_alias` resource ([#5961](https://github.com/inspec/inspec/pull/5961))
+- Added `routing_table` resource ([#5972](https://github.com/inspec/inspec/pull/5972))
 ## Improvements
 - Enhancements to output of progress-bar reporter ([#5966](https://github.com/inspec/inspec/pull/5956))
 - Enhanced `docker_container` resource with `have_volume` matcher ([#5944](https://github.com/inspec/inspec/pull/5944))
