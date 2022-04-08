@@ -8,5 +8,4 @@
 - Enhanced `user` resource with new matchers and properties ([#5959](https://github.com/inspec/inspec/pull/5959))
 ## Bug Fixes
 - Fixed the `service` resource on BSD to ensure installed: true isn't always returned. ([#5948](https://github.com/inspec/inspec/pull/5948))
-## Backward Incompatibilities
--
+- Updated Cisco XE device detection (train [#728](https://github.com/inspec/train/pull/728))
