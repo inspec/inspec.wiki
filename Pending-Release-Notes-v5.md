@@ -4,6 +4,6 @@
 ## Improvements
 - Enhanced `file` resource, adding `be_immutable` matcher, `content_as_yaml` and `content_as_json` properties ([#5986](https://github.com/inspec/inspec/pull/5986)).
 - Enhanced `service` resource with `be_monitored_by` and `have_start_mode` matchers ([#5981](https://github.com/inspec/inspec/pull/5981)).
-- Enhance `group` resource to have `have_gid` matcher ([#5987](https://github.com/inspec/inspec/pull/5987)).
+- Enhance `group` resource includes `have_gid` matcher ([#5987](https://github.com/inspec/inspec/pull/5987)).
 ## Bug Fixes
 - By default, make cookstyle checks for `inspec check` optional  ([#5989](https://github.com/inspec/inspec/pull/5989)).
