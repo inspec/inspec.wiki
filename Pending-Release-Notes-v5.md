@@ -1,5 +1,5 @@
 ## New Features
--
+- Added `zfs` resource ([#6004](https://github.com/inspec/inspec/pull/6004))
 ## Improvements
 -
 ## Bug Fixes
