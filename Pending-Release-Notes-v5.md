@@ -4,5 +4,6 @@
 -
 ## Bug Fixes
 - Fix for `service` resource on `amazonlinux2022` ([#5998](https://github.com/inspec/inspec/pull/5998))
+- Fixed `inspec json` command does not populate the inputs for the profile ([#6056](https://github.com/inspec/inspec/pull/6056))
 ## Backward Incompatibilities
 -
