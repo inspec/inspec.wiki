@@ -5,3 +5,4 @@
 - Enhanced x509_certificate resource with new properties and matchers ([#6041](https://github.com/inspec/inspec/pull/6041))
 ## Bug Fixes
 - Fixed `processes` resource to consider processes without path on Windows ([#6100](https://github.com/inspec/inspec/pull/6100))
+- Fixed a situation in which having a dependency on the same profile at different versions could lead to misleading results ([#6074](https://github.com/inspec/inspec/pull/6074))
