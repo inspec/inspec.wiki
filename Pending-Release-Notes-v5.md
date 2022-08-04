@@ -4,6 +4,7 @@
 - Added Podman support ([#6159](https://github.com/inspec/inspec/pull/6159))
 - Added --enhanced-outcomes option ([#6145](https://github.com/inspec/inspec/pull/6145))
 - Extended file format support for waivers (XLSX, JSON, CSV) ([#6193](https://github.com/inspec/inspec/pull/6193))
+- Added Podman resources ([#6183](https://github.com/inspec/inspec/pull/6183))
 ## Enhancements
 - Enhanced x509_certificate resource with new properties and matchers ([#6041](https://github.com/inspec/inspec/pull/6041))
 ## Bug Fixes
