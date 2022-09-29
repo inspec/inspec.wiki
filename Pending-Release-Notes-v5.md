@@ -5,6 +5,7 @@
 - Added --enhanced-outcomes option ([#6145](https://github.com/inspec/inspec/pull/6145))
 - Extended file format support for waivers (XLSX, JSON, CSV) ([#6193](https://github.com/inspec/inspec/pull/6193))
 - Added Podman resources ([#6183](https://github.com/inspec/inspec/pull/6183))
+- DSL keyword only_applicable_if added ([#6229](https://github.com/inspec/inspec/pull/6229))
 ## Enhancements
 - Enhanced x509_certificate resource with new properties and matchers ([#6041](https://github.com/inspec/inspec/pull/6041))
 - Enhanced `lxc` resource to test properties ([#6243](https://github.com/inspec/inspec/pull/6243))
