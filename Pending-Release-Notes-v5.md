@@ -13,3 +13,4 @@
 - Fixed `processes` resource to consider processes without path on Windows ([#6100](https://github.com/inspec/inspec/pull/6100))
 - Fixed a situation in which having a dependency on the same profile at different versions could lead to misleading results ([#6074](https://github.com/inspec/inspec/pull/6074))
 - Fixed `inspec sign` breaks when there is a period in the profile name ([#6261](https://github.com/inspec/inspec/pull/6261))
+- Fixed `oracledb_session` resource compatibility with AIX C shell ([#6257](https://github.com/inspec/inspec/pull/6257#top))
