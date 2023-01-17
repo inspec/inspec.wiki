@@ -18,3 +18,4 @@
 - Fix train-kubernetes plugin load issue ([#6334](https://github.com/inspec/inspec/pull/6334))
 - Fix undefined method error when airgapped ([#6337](https://github.com/inspec/inspec/pull/6337))
 - Use Ruby 3.1.2 in Omnibus build (fixes two CVEs) ([#6341](https://github.com/inspec/inspec/pull/6341))
+- Fix for profiles with dependent profiles ([#6377](https://github.com/inspec/inspec/pull/6377))
