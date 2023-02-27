@@ -1,8 +1,9 @@
 ## New Features
--
+- Added support for installing InSpec on RHEL 9. Scanning support already existed.  ([#6403](https://github.com/inspec/inspec/pull/6403))
 ## Improvements
--
+- 
 ## Bug Fixes
--
+- Fix for a profile gem dependency loading issue when a dependent gem is required inside profile libraries. ([#6408](https://github.com/inspec/inspec/pull/6408))
+- Fix for when a profile dependency is specified with a version pin; no specific version format is required now ([6410] (https://github.com/inspec/inspec/pull/6410))
 ## Backward Incompatibilities
 -
