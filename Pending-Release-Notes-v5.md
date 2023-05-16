@@ -9,5 +9,4 @@
 - Fix for a profile gem dependency loading issue when a dependent gem is required inside profile libraries. ([#6408](https://github.com/inspec/inspec/pull/6408))
 - Fix for when a profile dependency is specified with a version pin; no specific version format is required now ([6410](https://github.com/inspec/inspec/pull/6410))
 - Fix for configuring headers on a http resource on Windows using remote transport ([#6484](https://github.com/inspec/inspec/pull/6484))
-## Backward Incompatibilities
--
+- Fix for `host` resource to resolve all ipaddresses on Windows ([#6481](https://github.com/inspec/inspec/pull/6481))
