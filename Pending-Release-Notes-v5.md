@@ -1,5 +1,6 @@
 ## New Features
 - Added support for installing InSpec on RHEL 9. Scanning support already existed.  ([#6403](https://github.com/inspec/inspec/pull/6403))
+- Add nftables resources ([#6499](https://github.com/inspec/inspec/pull/6499))
 ## Improvements
 - Added a new array splitting mode to the internal SimpleConfig parsing library ([#6489](https://github.com/inspec/inspec/pull/6489))
 ## Bug Fixes
