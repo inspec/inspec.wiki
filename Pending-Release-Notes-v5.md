@@ -4,6 +4,7 @@
 - train-kubernetes now ships with inspec, easing installation ([#6512](https://github.com/inspec/inspec/pull/6512))
 ## Improvements
 - Added a new array splitting mode to the internal SimpleConfig parsing library ([#6489](https://github.com/inspec/inspec/pull/6489))
+- Add `postgres_session` support for custom port with a socket connection ([#6494](https://github.com/inspec/inspec/pull/6494))
 ## Bug Fixes
 - Fix for a profile gem dependency loading issue when a dependent gem is required inside profile libraries. ([#6408](https://github.com/inspec/inspec/pull/6408))
 - Fix for when a profile dependency is specified with a version pin; no specific version format is required now ([6410](https://github.com/inspec/inspec/pull/6410))
