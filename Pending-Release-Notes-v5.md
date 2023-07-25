@@ -10,3 +10,4 @@
 - Fix for when a profile dependency is specified with a version pin; no specific version format is required now ([6410](https://github.com/inspec/inspec/pull/6410))
 - Fix for configuring headers on a http resource on Windows using remote transport ([#6484](https://github.com/inspec/inspec/pull/6484))
 - Fix for `host` resource to resolve all ipaddresses on Windows ([#6481](https://github.com/inspec/inspec/pull/6481))
+- Fix for `--reporter` option clobbering `--config` options instead of merging, ([#6558](https://github.com/inspec/inspec/pull/6568))
