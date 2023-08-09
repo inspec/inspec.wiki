@@ -11,3 +11,4 @@
 - Fix for configuring headers on a http resource on Windows using remote transport ([#6484](https://github.com/inspec/inspec/pull/6484))
 - Fix for `host` resource to resolve all ipaddresses on Windows ([#6481](https://github.com/inspec/inspec/pull/6481))
 - Fix for `--reporter` option clobbering `--config` options instead of merging, ([#6568](https://github.com/inspec/inspec/pull/6568))
+- Fix for failing controls not getting waived ([#6588](https://github.com/inspec/inspec/pull/6588))
