@@ -8,6 +8,7 @@
 - Update latest EULA as used in Windows installers [#6655](https://github.com/inspec/inspec/pull/6655)
 
 ## Bug Fixes
+- `inspec archive` should not run check or export by default ([6659](https://github.com/inspec/inspec/pull/6659))
 - Exit early and properly if waiver file is corrupt ([6644](https://github.com/inspec/inspec/pull/6644))
 - Extended support to inspec parallel for reporters using config [#6578](https://github.com/inspec/inspec/pull/6578)
 - Fix for InSpec Parallel fails to fetch remote profiles due to cache contention. [#6546](https://github.com/inspec/inspec/pull/6546)
@@ -18,6 +19,7 @@
 ## Breaking Changes
 - A license key is now required to perform InSpec scans and most major operations. A license key may be provided interactively at first run, generated interactively, or provided through several automated means. Several tiers of licensing are available. For more details, see LINK TODO.
 - No further support for EOL Ruby 2.7
+
 
 
 
