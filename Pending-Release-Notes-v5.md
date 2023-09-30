@@ -12,6 +12,7 @@
 - Add `postgres_session` support for custom port with a socket connection ([#6494](https://github.com/inspec/inspec/pull/6494))
 - Doc changes to clarify that command timeout default was withdrawn ([#6511](https://github.com/inspec/inspec/pull/6511))
 ## Bug Fixes
+- Modified inspec archive to not check or export by default ([#6721](https://github.com/inspec/inspec/pull/6721))
 - Fix for a profile gem dependency loading issue when a dependent gem is required inside profile libraries. ([#6408](https://github.com/inspec/inspec/pull/6408))
 - Fix for when a profile dependency is specified with a version pin; no specific version format is required now ([6410](https://github.com/inspec/inspec/pull/6410))
 - Fix for configuring headers on a http resource on Windows using remote transport ([#6484](https://github.com/inspec/inspec/pull/6484))
