@@ -3,6 +3,7 @@
 ## Improvements
 - 
 ## Bug Fixes
+- Fix for mongodb_session resource prints debug level of information in profile run result([#6752]https://github.com/inspec/inspec/pull/6752)
 - Fix for inspec exec fails with git fetcher if current directory does not have .git directory ([#6750]https://github.com/inspec/inspec/pull/6750)
 - Modified inspec archive to not check or export by default ([#6720](https://github.com/inspec/inspec/pull/6720))
 - Latest EULA changes for InSpec installers (Mac & Windows) ([#6725](https://github.com/inspec/inspec/pull/6725) [#6710](https://github.com/inspec/inspec/pull/6710))
