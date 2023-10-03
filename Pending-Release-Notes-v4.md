@@ -1,11 +1,3 @@
-## Security
-
-We modified the `inspec archive` CLI command to not check or export profiles by default.
-Previously, `inspec archive` would run `inspec check` and `inspec export` automatically before archiving a profile.
-These commands could execute malicious code if it were included in an InSpec profile.
-
-If you want InSpec to check and export a profile when running `inspec archive`, now you must add the `--check` and `--export` options. ([#6720](https://github.com/inspec/inspec/pull/6720))
-
 ## End User License Agreement 
 
 We've updated the Chef End User License Agreement (EULA).
