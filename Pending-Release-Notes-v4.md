@@ -11,7 +11,7 @@ Contact [Chef Support](https://community.progress.com/s/products/chef) for more 
 
 ## Bug Fixes
 
-- Fixed the `service` resource to prevent negative status from crashing launchd resource (([#6751](https://github.com/inspec/inspec/pull/6751))
+- Fixed the `service` resource to prevent negative status from crashing launchd resource ([#6751](https://github.com/inspec/inspec/pull/6751))
 - Fixed the `inspec exec` command so that it can fetch a profile from a repository that isn't managed with Git and doesn't have a `.git` directory. ([#6750](https://github.com/inspec/inspec/pull/6750))
 - Fixed the `inspec json` command so that inputs specified in an `inspec.yml` file are included in the output JSON file. ([#6059](https://github.com/inspec/inspec/pull/6059))
 - Fixed an issue where a profile that includes different versions of a dependency would only list one of the versions in the reporter output. ([#6163](https://github.com/inspec/inspec/pull/6163))
