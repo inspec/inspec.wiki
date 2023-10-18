@@ -1,30 +1,53 @@
-## New Features
-- Added `inspec parallel` command, allowing simultaneous execution of multiple profiles or targets ([#5975](https://github.com/inspec/inspec/pull/5975)) 
-- Added support for chef-licensing, allowing setting of a license key on first run ([#6559])(https://github.com/inspec/inspec/pull/6559))
+## Chef licensing
+
+Chef InSpec now requires a license key to run.
+Before you can execute scans with InSpec, you must accept the Chef EULA and add a license key.
+
+Commercial users can find their license key in [Chef Support Hub](https://community.progress.com/s/products/chef).  Users can [request a Free or Trial license](https://www.chef.io/licensing/inspec/license-generation-free-trial) that comes with product limitations. See the license tiers section below.
+
+For more information on adding a license key to InSpec and Chef licenses, see [Chef InSpec's licensing documentation](https://docs.chef.io/inspec/license/) and [Chef licensing documentation](https://docs.chef.io/licensing/).
+
+### License tiers
+
+We've updated the Chef End User License Agreement (EULA). The terms of the EULA are the same as they were before, but we've created three license tiers: Free, Trial, and Commercial.
+
+The Free tier allows personal/non-commercial users to scan 10 targets for an unlimited period of time.
+The Trial tier allows trial users to scan unlimited targets for 30 days.
+The Commercial tier gives users the features and benefits that come with the subscription they've purchased.
+
+Users who would like to try Chef InSpec 6 can [request a free or trial license](https://www.chef.io/licensing/inspec/license-generation-free-trial), which come with product limitations.
+
+See our [licensing documentation](https:://docs.chef.io/licensing/) or contact [Chef Support](https://community.progress.com/s/products/chef) for more information.
+
+## New features
+
+### InSpec Parallel
+
+The new `inspec parallel` command allows you to simultaneously run multiple audits on multiple cloud or on-prem targets.
+This can speed up audits and allow you to remediate problems more quickly.
+
+For more information, see the [InSpec Parallel documentation](https://docs.chef.io/inspec/parallel/)
+
 ## Enhancements
-- Added option for silent inspec parallel run ([#6170](https://github.com/inspec/inspec/pull/6170))
-- Feature Config File and Logger Support [#6260](https://github.com/inspec/inspec/pull/6260)
-- Update latest EULA as used in MacOS installers [#6652](https://github.com/inspec/inspec/pull/6652)
-- Update latest EULA as used in Windows installers [#6655](https://github.com/inspec/inspec/pull/6655)
+
+### Security
+
+We modified the `inspec archive` CLI command to not check or export profiles by default.
+Previously, `inspec archive` would run `inspec check` and `inspec export` automatically before archiving a profile.
+These commands could execute malicious code if it were included in an InSpec profile.
+
+If you want InSpec to check and export a profile when running `inspec archive`, you must now add the `--check` and `--export` options. ([#6721](https://github.com/inspec/inspec/pull/6721))
 
 ## Bug Fixes
-- `inspec archive` should not run check or export by default ([6659](https://github.com/inspec/inspec/pull/6659))
-- Exit early and properly if waiver file is corrupt ([6644](https://github.com/inspec/inspec/pull/6644))
-- Extended support to inspec parallel for reporters using config [#6578](https://github.com/inspec/inspec/pull/6578)
-- Fix for InSpec Parallel fails to fetch remote profiles due to cache contention. [#6546](https://github.com/inspec/inspec/pull/6546)
-- Fix for inspec parallel on windows crashing due to error log rename [#74](https://github.com/inspec/inspec-prime/pull/74) ([clintoncwolfe](https://github.com/clintoncwolfe))
-- Fix for InSpec Parallel hangs on certain CIS profiles  [#71](https://github.com/inspec/inspec-prime/pull/71)
 
+### Waiver files
+
+We improved how InSpec handles malformed waiver files. ([6644](https://github.com/inspec/inspec/pull/6644))
+
+Previously InSpec would run until it finished processing a profile and then return an error if there was a problem with a waiver file. Error messages could be quite long and it could take InSpec hours to complete large profiles, wasting users' time.
+
+Now InSpec exits immediately and returns an error if it detects a malformed waiver file. This includes waiver files missing required parameters and YAML files that fail linting.
 
 ## Breaking Changes
-- A license key is now required to perform InSpec scans and most major operations. A license key may be provided interactively at first run, generated interactively, or provided through several automated means. Several tiers of licensing are available. For more details, see LINK TODO.
-- No further support for EOL Ruby 2.7
 
-
-
-
-
-
-
-
-
+- We no longer support Ruby 2.7 since it became end-of-life (EOL) in March 2023.
