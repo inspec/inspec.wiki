@@ -30,13 +30,6 @@ For more information, see the [InSpec Parallel documentation](https://docs.chef.
 
 ## Enhancements
 
-### Security
-
-We modified the `inspec archive` CLI command to not check or export profiles by default.
-Previously, `inspec archive` would run `inspec check` and `inspec export` automatically before archiving a profile.
-These commands could execute malicious code if it were included in an InSpec profile.
-
-If you want InSpec to check and export a profile when running `inspec archive`, you must now add the `--check` and `--export` options. ([#6721](https://github.com/inspec/inspec/pull/6721))
 
 ## Bug Fixes
 
