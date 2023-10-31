@@ -9,6 +9,12 @@ The Commercial tier gives users the features and benefits that come with the sub
 
 Contact [Chef Support](https://community.progress.com/s/products/chef) for more information.
 
+## Security Updates 
+
+Updates in this release provide fixes for the following CVE(s): 
+
+- CVE-2023-42658 InSpec archive command vulnerable to maliciously crafted profile (#[6721](https://github.com/inspec/inspec/pull/6721))
+
 ## Improvements
 
 - Updated the Docker base image to support Ubuntu 22.04. ([#6526](https://github.com/inspec/inspec/pull/6526))
