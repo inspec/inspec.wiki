@@ -9,6 +9,12 @@ The Commercial tier gives users the features and benefits that come with the sub
 
 Contact [Chef Support](https://community.progress.com/s/products/chef) for more information.
 
+## Security Updates 
+
+Updates in this release provide fixes for the following CVE(s): 
+
+- CVE-2023-42658 InSpec archive command vulnerable to maliciously crafted profile (#[6720](https://github.com/inspec/inspec/pull/6720))
+
 ## Bug Fixes
 
 - Fixed resolving dependent profiles so that it works regardless of what version scheme you use for version pinning, not just semver (#[6471](https://github.com/inspec/inspec/pull/6471))
