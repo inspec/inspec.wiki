@@ -41,6 +41,10 @@ Previously InSpec would run until it finished processing a profile and then retu
 
 Now InSpec exits immediately and returns an error if it detects a malformed waiver file. This includes waiver files missing required parameters and YAML files that fail linting.
 
+### InSpec Check and InSpec Export
+
+The `inspec check` and `inspec export` commands have been overhauled to now be parser-based ([6816](https://github.com/inspec/inspec/pull/6816)).
+
 ## Breaking Changes
 
 - We no longer support Ruby 2.7 since it became end-of-life (EOL) in March 2023.
