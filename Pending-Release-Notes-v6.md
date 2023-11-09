@@ -28,6 +28,10 @@ This can speed up audits and allow you to remediate problems more quickly.
 
 For more information, see the [InSpec Parallel documentation](https://docs.chef.io/inspec/parallel/)
 
+### Audit Logging (Preview)
+
+If you set the environment variable `CHEF_PREVIEW_AUDIT_LOGGING` to any non-empty value, Chef InSpec 6 will now start writing a file named `~/.inspec/logs/inspec-audit-TIMESTAMP-PID.log` in JSON format with details about the commands and file accesses that the underlying Train connection is experiencing. This feature is limited in capability and is in preview, seeking user feedback for future feature development. For more details, see [InSpec Audit Log](https://docs.chef.io/inspec/audit_log/).
+
 ### Mandatory Profile Signing (Preview)
 
 If you set the environment variable `CHEF_PREVIEW_MANDATORY_PROFILE_SIGNING` to any non-empty value, Chef InSpec 6 will now require all profile execution to occur on signed profiles only. Signed profiles, or `.iaf` files, are digital artifacts created using the `inspec sign` command. They can be used to create a chain of trust between your content author and your compliance target.  For more information on the feature, which is in preview in Chef InSpec 6 but will be enabled in a future major version, please see [InSpec Signing](https://docs.chef.io/inspec/signing/).
