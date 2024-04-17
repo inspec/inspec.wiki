@@ -1,11 +1,11 @@
 ## Bug Fixes
 
 - Fixed the `virtualization.virtual_system?` helper in the virtualization resource to correctly return `true` if run against a Podman container. ([#6949](https://github.com/inspec/inspec/pull/6949))
-- Silenced warnings about transforming URL fetcher into the git fetcher when executing profiles from a Git repository. This message is now added to the debug log. ([#6956](https://github.com/inspec/inspec/pull/6956))
+- Silenced warnings about transforming the URL fetcher into the git fetcher when executing profiles from a Git repository. This message is now added to the debug log. ([#6956](https://github.com/inspec/inspec/pull/6956))
 
 ## Improvements
 
-- Updated the output of the `cmp` matcher when a control fails while using a negation such as 'should_not'.
+- Updated the output of the `cmp` matcher when a control fails while using a negation such as 'should_not'. ([#6986](https://github.com/inspec/inspec/pull/6986))
 
   For example, if the value of `key` is `3`, then this fails:
   
