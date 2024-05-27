@@ -1,5 +1,5 @@
 ## New Features
-- Added new ssh_key resource to verifies different types of ssh keys like RSA, ECDSA, DSA, Ed25519   ([6656]https://github.com/inspec/inspec/pull/6656)
+- Added new ssh_key resource to verifies different types of ssh keys like RSA, ECDSA, DSA, Ed25519   ([6656](https://github.com/inspec/inspec/pull/6656))
 
 ## Improvements
 - Added delay for InSpec parallel status reporter for clear reporting. ([6693](https://github.com/inspec/inspec/pull/6993))
