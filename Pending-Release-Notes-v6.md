@@ -1,11 +1,12 @@
 ## New Features
-- Added new ssh_key resource to verifies different types of ssh keys like RSA, ECDSA, DSA, Ed25519   https://github.com/inspec/inspec/pull/6656 ([Vasu1105](https://github.com/Vasu1105))
+- Added new ssh_key resource to verifies different types of ssh keys like RSA, ECDSA, DSA, Ed25519   ([6656]https://github.com/inspec/inspec/pull/6656)
 
 ## Improvements
-- Added delay for InSpec parallel status reporter for clear reporting. https://github.com/inspec/inspec/pull/6993 ([Nik08](https://github.com/Nik08))
+- Added delay for InSpec parallel status reporter for clear reporting. ([6693](https://github.com/inspec/inspec/pull/6993))
+
 ## Bug Fixes
-- Fix uninitialized constant Parser::AST::Processor::Mixin https://github.com/inspec/inspec/pull/7030 ([stanhu](https://github.com/stanhu))
-- CHEF-6000: Fix URL fetcher failure to work when current directory is not a Git repository https://github.com/inspec/inspec/pull/7023 ([ahasunos](https://github.com/ahasunos))
+- Fixed the Uninitialized constant Parser::AST::Processor::Mixin error with the Parser gem dependency. ([7030](https://github.com/inspec/inspec/pull/7030))
+- Fixed an error with the URL fetcher which failed to work when the current directory is not a Git repositor. ([7023](https://github.com/inspec/inspec/pull/7023))
 - CHEF-9848 - Exclude Warning "Unrecognized feature name" for Custom InSpec plugins. https://github.com/inspec/inspec/pull/6988 ([Vasu1105](https://github.com/Vasu1105))
 - Allow the negate formating for cmp https://github.com/inspec/inspec/pull/6862 ([Taknok](https://github.com/Taknok))
 - CHEF-6412: Fix for virutalization resource undefined method file_read https://github.com/inspec/inspec/pull/6947 ([Vasu1105](https://github.com/Vasu1105))
