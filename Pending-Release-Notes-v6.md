@@ -29,7 +29,7 @@ Thanks [@Taknok](https://github.com/Taknok)!
 - Fixed streaming reporter to capture InSpec scan progress correctly ([#6912](https://github.com/inspec/inspec/pull/6912))
 - Added backward compatibility to support waivers with Chef Client ([#6919](https://github.com/inspec/inspec/pull/6919))
 - Removed dependency on active-support function blank? ([#6914](https://github.com/inspec/inspec/pull/6914))
-- Added patch for broken reporter integration for compliance phase ([#6859](https://github.com/inspec/inspec/pull/6859))
+- Fixed broken reporter integration for compliance phase ([#6859](https://github.com/inspec/inspec/pull/6859))
 
 
 
