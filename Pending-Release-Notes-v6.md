@@ -8,14 +8,17 @@
 For example, if the value of key is 3, then this fails:
 
 `its(key) { should_not cmp "3" }`
+
 and returns this output:
 
 `expected: 3`
      `got: 3`
+
 The updated output returns:
 
 `expected it not to be == "3"`
      `got: 3`
+
 Thanks [@Taknok](https://github.com/Taknok)!
 
 ## Bug Fixes
