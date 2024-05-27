@@ -1,8 +1,8 @@
 ## New Features
-- CHEF-3962: Adds ability to verify ssh keys https://github.com/inspec/inspec/pull/6656 ([Vasu1105](https://github.com/Vasu1105))
+- Added new ssh_key resource to verifies different types of ssh keys like RSA, ECDSA, DSA, Ed25519   https://github.com/inspec/inspec/pull/6656 ([Vasu1105](https://github.com/Vasu1105))
 
 ## Improvements
-- CHEF-3833 Added delay for InSpec parallel status reporter https://github.com/inspec/inspec/pull/6993 ([Nik08](https://github.com/Nik08))
+- Added delay for InSpec parallel status reporter for clear reporting. https://github.com/inspec/inspec/pull/6993 ([Nik08](https://github.com/Nik08))
 ## Bug Fixes
 - Fix uninitialized constant Parser::AST::Processor::Mixin https://github.com/inspec/inspec/pull/7030 ([stanhu](https://github.com/stanhu))
 - CHEF-6000: Fix URL fetcher failure to work when current directory is not a Git repository https://github.com/inspec/inspec/pull/7023 ([ahasunos](https://github.com/ahasunos))
