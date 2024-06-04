@@ -22,9 +22,9 @@ The updated output returns:
 Thanks [@Taknok](https://github.com/Taknok)!
 
 ## Bug Fixes
-- Fixed the Uninitialized constant Parser::AST::Processor::Mixin error with the Parser gem dependency. ([7030](https://github.com/inspec/inspec/pull/7030))
-- Fixed an error with the URL fetcher which failed to work when the current directory is not a Git repositor. ([7023](https://github.com/inspec/inspec/pull/7023))
-- Exclude Warning "Unrecognized feature name" for Custom InSpec plugins. ([6988](https://github.com/inspec/inspec/pull/6988))
+- Fixed the Uninitialized constant Parser::AST::Processor::Mixin error with the Parser gem dependency. ([#7030](https://github.com/inspec/inspec/pull/7030))
+- Fixed an error with the URL fetcher which failed to work when the current directory is not a Git repositor. ([#7023](https://github.com/inspec/inspec/pull/7023))
+- Exclude Warning "Unrecognized feature name" for Custom InSpec plugins. ([#6988](https://github.com/inspec/inspec/pull/6988))
 - Fixed the virtualization.virtual_system? helper in the virtualization resource to correctly return true if run against a Podman container.  ([#6947](https://github.com/inspec/inspec/pull/6947))
 - Fixed streaming reporter to capture InSpec scan progress correctly ([#6912](https://github.com/inspec/inspec/pull/6912))
 - Added backward compatibility to support waivers with Chef Client ([#6919](https://github.com/inspec/inspec/pull/6919))
