@@ -22,7 +22,7 @@ The updated output returns:
 Thanks [@Taknok](https://github.com/Taknok)!
 
 ## Bug Fixes
-- Fixed the URL fetcher to use git ls-remote command without --symref option ([#7043])
+- Fixed the URL fetcher to use git ls-remote command without --symref option ([#7043](https://github.com/inspec/inspec/pull/7043))
 - Fixed the Uninitialized constant Parser::AST::Processor::Mixin error with the Parser gem dependency. ([#7030](https://github.com/inspec/inspec/pull/7030))
 - Fixed an error with the URL fetcher which failed to work when the current directory is not a Git repositor. ([#7023](https://github.com/inspec/inspec/pull/7023))
 - Exclude Warning "Unrecognized feature name" for Custom InSpec plugins. ([#6988](https://github.com/inspec/inspec/pull/6988))
