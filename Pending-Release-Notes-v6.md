@@ -2,7 +2,7 @@
 - Added new ssh_key resource to verifies different types of ssh keys like RSA, ECDSA, DSA, Ed25519   ([#6656](https://github.com/inspec/inspec/pull/6656))
 
 ## Enhancement
-- Adds ability to reconfigure the InSpec backend to a Target Mode enabled connection. ([#7058]https://github.com/inspec/inspec/pull/7058)
+- Adds ability to reconfigure the InSpec backend to a Target Mode enabled connection. ([#7058](https://github.com/inspec/inspec/pull/7058))
 
 ## Improvements
 - Added delay for InSpec parallel status reporter for clear reporting. ([#6693](https://github.com/inspec/inspec/pull/6993))
