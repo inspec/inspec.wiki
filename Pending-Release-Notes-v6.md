@@ -1,12 +1,17 @@
 ## New Features
-- Added new ssh_key resource to verifies different types of ssh keys like RSA, ECDSA, DSA, Ed25519   ([#6656](https://github.com/inspec/inspec/pull/6656))
+- Added telemetry for License usage ([#6012](https://github.com/inspec/inspec/pull/6012))
+- Added new ssh_key resource to verify different types of ssh keys like RSA, ECDSA, DSA, Ed25519   ([#6656](https://github.com/inspec/inspec/pull/6656))
 
 ## Enhancement
-- Adds ability to reconfigure the InSpec backend to a Target Mode enabled connection. ([#7058](https://github.com/inspec/inspec/pull/7058))
+- Added c shell support for sybase_session resource.([#7069](https://github.com/inspec/inspec/pull/7069))
+- Added the ability to reconfigure the InSpec backend to a Target Mode enabled connection. ([#7058](https://github.com/inspec/inspec/pull/7058))
 
 ## Improvements
+- Fixed incomplete string escaping or encoding ([#7078](https://github.com/inspec/inspec/pull/7078))
+- Fixed regular expressing which was missing anchor ([#7077](https://github.com/inspec/inspec/pull/7077))
+- Remove the use of `Kernel.open` or `IO.read` or similar sinks with a non-constant value ([#7079](https://github.com/inspec/inspec/pull/7079))
 - Added delay for InSpec parallel status reporter for clear reporting. ([#6693](https://github.com/inspec/inspec/pull/6993))
-- Updated the output of the cmp matcher when a control fails while using a negation such as ‘should_not’. ([#6862](https://github.com/inspec/inspec/pull/6862))
+- Updated the output of the cmp matcher when control fails while using a negation such as ‘should_not’. ([#6862](https://github.com/inspec/inspec/pull/6862))
 
 For example, if the value of key is 3, then this fails:
 
