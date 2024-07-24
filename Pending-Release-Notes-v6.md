@@ -1,5 +1,5 @@
 ## New Features
-- Added sshd_active_config resource to find and test configuration data for the OpenSSH daemon ([#7070]((https://github.com/inspec/inspec/pull/7070))
+- Added sshd_active_config resource to find and test configuration data for the OpenSSH daemon ([#7070](https://github.com/inspec/inspec/pull/7070))
 - Added telemetry for License usage ([#6012](https://github.com/inspec/inspec/pull/6012))
 - Added new ssh_key resource to verify different types of ssh keys like RSA, ECDSA, DSA, Ed25519   ([#6656](https://github.com/inspec/inspec/pull/6656))
 
