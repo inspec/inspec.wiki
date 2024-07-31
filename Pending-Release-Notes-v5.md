@@ -1,11 +1,6 @@
-## New Features
--
 ## Enhancement
 
 - Added C shell support to the sybase_session resource. ([#7069](https://github.com/inspec/inspec/pull/7069))
-
-## Improvements
--
 
 ## Security improvements
 
