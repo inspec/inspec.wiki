@@ -11,5 +11,5 @@
 
   ([#7136](https://github.com/inspec/inspec/pull/7136))
 
-- Handled postgres_session resource password authentication error when fatal ([7154](https://github.com/inspec/inspec/pull/7154))
+- The postgres_session resource now correctly returns an error when the password authentication fails. ([7154](https://github.com/inspec/inspec/pull/7154))
 
