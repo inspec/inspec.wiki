@@ -7,7 +7,10 @@
 - The oracledb_session resource has the following bug fixes:
 
   - oracledb_session resource now correctly executes profiles against Oracle Database 12 on Solaris
-  - Improved the handling of special characters in oracledb_session resource queries. Characters like `,` and `$` no longer require four backslash escape characters (for example `\\\\$`) in a query.
+  - The oracledb_session resource now correctly passes queries 
+    with certain special characters and escape backslashes to PostgreSQL.
+    Previously queries with special characters like `,` or `$` that were escaped using a double backslash (for example, `\\,`)
+    were converted by postgres_session to have four backslashes (for example `\\\\,`).
 
   ([#7136](https://github.com/inspec/inspec/pull/7136))
 
