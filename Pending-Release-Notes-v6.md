@@ -1,7 +1,7 @@
 ## Enhancement
 
 - Improved error handling when evaluating Chef InSpec licenses. ([#7121](https://github.com/inspec/inspec/pull/7121))
-- Improved license & entitlement management and disable telemetry for InSpec under Test Kitchen. ([#7168](https://github.com/inspec/inspec/pull/7168))
+- Improved license & entitlement management and disabled telemetry for InSpec under Test Kitchen. ([#7168](https://github.com/inspec/inspec/pull/7168))
 
 ## Improvements
 
