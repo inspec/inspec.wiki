@@ -1,4 +1,4 @@
-## Release Date: 12 December,2024
+## Release Date: 13 December,2024
 ## New Features
 
 - Introduce a `--legacy` flag in the `inspec automate upload` command to provide compatibility with legacy checks and export options. ([#7200](https://github.com/inspec/inspec/pull/7200))
