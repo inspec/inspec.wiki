@@ -5,7 +5,7 @@
 
 ## CVE's
 
-- Version bumped for Ruby Webrick from 1.8.1 to 1.9.1. An issue was discovered in the Webrick toolkit through 1.8.1 for Ruby. It allows HTTP request smuggling by providing both a Content-Length header and a Transfer-Encoding header. ([#7236](https://github.com/inspec/inspec/pull/7236))
+- Version bumped for Ruby Webrick omnibus dependency from 1.8.1 to 1.9.1. An issue was discovered in the Webrick toolkit through 1.8.1 for Ruby. It allows HTTP request smuggling by providing both a Content-Length header and a Transfer-Encoding header. ([#7236](https://github.com/inspec/inspec/pull/7236))
 
 ## Improvements
 
