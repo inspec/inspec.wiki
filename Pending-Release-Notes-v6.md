@@ -10,7 +10,6 @@
 ## Improvements
 - Use of a better cryptographic hashing algorithm on sensitive data. ([#7261](https://github.com/inspec/inspec/pull/7261))
 
-
 ## Dependency Updates
 
 
