@@ -1,4 +1,5 @@
 ## New Features
+- Deprecation notice about moving core resource packs to their individual gems from next major release ([#7219](https://github.com/inspec/inspec/pull/7219))
 
 ## CVEs
 
@@ -7,6 +8,8 @@
 - Fixes REXML ReDoS vulnerability. ([#7199](https://github.com/inspec/inspec/pull/7199))
 
 ## Improvements
+- Use of a better cryptographic hashing algorithm on sensitive data
+
 
 ## Dependency Updates
 
