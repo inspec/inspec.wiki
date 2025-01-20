@@ -12,11 +12,10 @@
 - Fixes HTTP Request Smuggling in ruby webrick. ([#7214](https://github.com/inspec/inspec/pull/7214))
 - Fixes REXML denial of service vulnerability. ([#7199](https://github.com/inspec/inspec/pull/7199))
 - Fixes REXML ReDoS vulnerability. ([#7199](https://github.com/inspec/inspec/pull/7199))
-- Upgraded Ruby Webrick from 1.8.1 to 1.9.1 to address [CVE-2024-47220](https://nvd.nist.gov/vuln/detail/cve-2024-47220). ([#7236](https://github.com/inspec/inspec/pull/7236))
 
 ## Improvements
 - Use of a better cryptographic hashing algorithm on sensitive data. ([#7261](https://github.com/inspec/inspec/pull/7261))
-- Improvements in error handling of plugin installation error ([#7161](https://github.com/inspec/inspec/pull/7161))
+- Improvements in error handling of plugin installation error. ([#7161](https://github.com/inspec/inspec/pull/7161))
 
 ## Dependency Updates
 
