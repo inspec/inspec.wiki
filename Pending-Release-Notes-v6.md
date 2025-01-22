@@ -16,6 +16,7 @@
 ## Improvements
 - Use of a better cryptographic hashing algorithm on sensitive data. ([#7261](https://github.com/inspec/inspec/pull/7261))
 - Improvements in error handling of plugin installation error. ([#7161](https://github.com/inspec/inspec/pull/7161))
+- Fixed the encoding issues with special characters in passwords for Postgres Session resource ([#7277](https://github.com/inspec/inspec/pull/7277))
 
 ## Dependency Updates
 
