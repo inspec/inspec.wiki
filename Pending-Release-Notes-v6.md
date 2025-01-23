@@ -9,9 +9,9 @@
 
 ## CVEs
 
-- Fixes HTTP Request Smuggling in ruby webrick. ([#7214](https://github.com/inspec/inspec/pull/7214))
-- Fixes REXML denial of service vulnerability. ([#7199](https://github.com/inspec/inspec/pull/7199))
-- Fixes REXML ReDoS vulnerability. ([#7199](https://github.com/inspec/inspec/pull/7199))
+- Fixes HTTP Request Smuggling in ruby webrick [CVE-2024-47220](https://nvd.nist.gov/vuln/detail/cve-2024-47220). ([#7214](https://github.com/inspec/inspec/pull/7214))
+- Fixes REXML denial of service vulnerability [CVE-2024-43398](https://nvd.nist.gov/vuln/detail/CVE-2024-43398). ([#7199](https://github.com/inspec/inspec/pull/7199))
+- Fixes REXML ReDoS vulnerability [CVE-2024-49761](https://nvd.nist.gov/vuln/detail/CVE-2024-49761). ([#7199](https://github.com/inspec/inspec/pull/7199))
 
 ## Improvements
 - Use of a better cryptographic hashing algorithm on sensitive data. ([#7261](https://github.com/inspec/inspec/pull/7261))
