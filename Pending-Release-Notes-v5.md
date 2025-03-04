@@ -9,13 +9,10 @@ Release Date: 5 March, 2025.
 ## CVEs
 
 - Upgraded Rack from 2.2.9 to 2.2.11 to address [CVE-2025-25184](https://nvd.nist.gov/vuln/detail/CVE-2025-25184). ([#7316](https://github.com/inspec/inspec/pull/7316))
+- Updated train-winrm from 0.2 to 0.2.17 to address [CVE-2024-49761](https://nvd.nist.gov/vuln/detail/CVE-2024-49761). ([#7296](https://github.com/inspec/inspec/pull/7296))
 
 ## Bug Fixes
 
 - Fixed an issue in the `postgres_session` resource for special characters in passwords ([#7276](https://github.com/inspec/inspec/pull/7276)).
   
   Formatted and encoded the password variable for `postgres_session` to avoid breaking the connection string.
-
-## Dependency update
-
-- Updated `train-winrm` to pull in new dependencies and prevent potential future CVE's ([#7296](https://github.com/inspec/inspec/pull/7296)).
