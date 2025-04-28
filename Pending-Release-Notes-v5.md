@@ -1,8 +1,8 @@
-## New Features
--
+Release Date: To be decided
+
 ## Improvements
 -
 ## Bug Fixes
 -
-## Backward Incompatibilities
+## Dependency update
 -
