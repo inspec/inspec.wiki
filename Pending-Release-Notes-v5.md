@@ -1,4 +1,4 @@
-Release Date: To be decided
+Release Date: 6 May, 2025
 
 ## Improvements
 
