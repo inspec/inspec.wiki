@@ -1,12 +1,12 @@
-Release Date: 7 May, 2025
+Release Date: May 7, 2025
 
 ## Improvements
 
 - We improved error handling in the `audit_policy` resource by raising a resource failure when the exit status is non-zero. This fixes issues such as `Error 0x00000057 occurred: The parameter is incorrect` on Windows clients. ([#7319](https://github.com/inspec/inspec/pull/7319))
 
-## Bug Fixes
+## Bug fixes
 
-- Fixed the `inspec check` command when running profiles with empty files or files with only comments and no tests. ([#7332](https://github.com/inspec/inspec/pull/7332))
+- We fixed the `inspec check` command when running profiles with empty files or files with only comments and no tests. ([#7332](https://github.com/inspec/inspec/pull/7332))
 
 ### Waiver files
 
