@@ -1,8 +1,8 @@
-## New Features
--
 ## Improvements
 -
-## Bug Fixes
+## Bug fixes
 -
-## Backward Incompatibilities
+## CVEs
+-
+## Dependency Updates
 -
