@@ -5,4 +5,5 @@
 ## CVEs
 -
 ## Dependency Updates
--
+- Upgraded Ruby and Ruby Devkit to 3.1.7 for Habitat packages 
+- Upgraded Ruby and Ruby Devkit to 3.1.7 for Omnibus packages 
