@@ -6,8 +6,8 @@ Release Date: 31 July,2025
 
 ## CVEs
 - Upgraded Rack dependency in Omnibus from `2.2.11` to `2.2.14` to address [CVE-2025-46727](https://nvd.nist.gov/vuln/detail/cve-2025-46727)([#7428](https://github.com/inspec/inspec/pull/7428))
-- Upgrade `thor` from `>= 0.20, < 1.3.0` to `>= 0.20, < 1.5.0` to address [CVE-2025-54314](https://nvd.nist.gov/vuln/detail/CVE-2025-54314)([#7442](https://github.com/inspec/inspec/pull/7442))
-- Upgrade `thor` dependency in Omnibus from `1.3.1` to `1.4.0` to address [CVE-2025-54314](https://nvd.nist.gov/vuln/detail/CVE-2025-54314)([#7461](https://github.com/inspec/inspec/pull/7461))
+- Upgraded `thor` from `>= 0.20, < 1.3.0` to `>= 0.20, < 1.5.0` to address [CVE-2025-54314](https://nvd.nist.gov/vuln/detail/CVE-2025-54314)([#7442](https://github.com/inspec/inspec/pull/7442))
+- Upgraded `thor` dependency in Omnibus from `1.3.1` to `1.4.0` to address [CVE-2025-54314](https://nvd.nist.gov/vuln/detail/CVE-2025-54314)([#7461](https://github.com/inspec/inspec/pull/7461))
 
 ## Dependency Updates
 - Dropped Ruby 3.0 support ([#7359](https://github.com/inspec/inspec/pull/7359))
