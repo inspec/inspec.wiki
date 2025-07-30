@@ -19,3 +19,4 @@ Release Date: July 31, 2025
 - Upgraded `rspec-its` from `~> 1.2` to `>= 1.2, < 3.0`. ([#7436](https://github.com/inspec/inspec/pull/7436))
 - Upgraded `rspec` from `>= 3.9, <= 3.12` to `>= 3.9, <= 3.14`. ([#7432](https://github.com/inspec/inspec/pull/7432))
 - Upgraded `rubyzip` from `>= 1.2.2, < 3.0` to `>= 1.2.2, < 4.0`. ([#7469](https://github.com/inspec/inspec/pull/7469))
+- Upgraded `signet` from `< 0.20.0` to `< 0.21.0`([#7458](https://github.com/inspec/inspec/pull/7458))
