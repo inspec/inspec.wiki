@@ -6,8 +6,6 @@
   - Added the `--socks_user` and `--socks_password` options for authenticating with a SOCKS5 proxy.
   - Added the `--kerberos_realm` and `--kerberos_service` options for Kerberos authentication.
 
-  For more information, see the [InSpec Shell documentation](https://docs.chef.io/inspec/shell/#use-the-inspec-shell-with-a-socks5-proxy).
-
 ## Dependency updates
 
 - Updated the `mongo` gem to version 2.21.3. ([#7504](https://github.com/inspec/inspec/pull/7504/))
