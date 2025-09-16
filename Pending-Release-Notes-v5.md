@@ -11,10 +11,9 @@
 ## Dependency updates
 
 - Updated the `mongo` gem to version 2.21.3. ([#7504](https://github.com/inspec/inspec/pull/7504/))
-- Updated `omnibus-software` to version 25.8.342. ([#7500](https://github.com/inspec/inspec/pull/7500/))
-- Updated Train dependencies. ([#7508](https://github.com/inspec/inspec/pull/7508/))
+- Updated train dependencies. ([#7508](https://github.com/inspec/inspec/pull/7508/))
 
-   - `train/train-core` to 3.13.4+ 
-   - `train-winrm` to 0.4.0+
+   - `train/train-core` to >= 3.13.4 
+   - `train-winrm` to >= 0.4.0
 
-- Updated `signet` upper bound to < 0.22.0 ([#7511](https://github.com/inspec/inspec/pull/7511/))
+- Updated `signet` to < 0.22.0 ([#7511](https://github.com/inspec/inspec/pull/7511/))
