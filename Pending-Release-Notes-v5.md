@@ -1,3 +1,4 @@
+Release date: 22 September 2025
 ## New features
 
 - We added SOCKS5 proxy and Kerberos authentication options in the InSpec CLI. ([#7448](https://github.com/inspec/inspec/pull/7448))
