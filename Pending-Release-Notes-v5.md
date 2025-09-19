@@ -1,4 +1,5 @@
-Release date: 22 September 2025
+Release date: September 22, 2025
+
 ## New features
 
 - We added SOCKS5 proxy and Kerberos authentication options in the InSpec CLI. ([#7448](https://github.com/inspec/inspec/pull/7448))
@@ -16,8 +17,7 @@ Release date: 22 September 2025
 - Updated the `mongo` gem to version 2.21.3. ([#7504](https://github.com/inspec/inspec/pull/7504/))
 - Updated train dependencies. ([#7508](https://github.com/inspec/inspec/pull/7508/))
 
-
    - `train/train-core` to >= 3.13.4 
    - `train-winrm` to >= 0.4.0
 
-- Updated `signet` to < 0.22.0 ([#7511](https://github.com/inspec/inspec/pull/7511/))
+- Updated `signet` to < 0.22.0. ([#7511](https://github.com/inspec/inspec/pull/7511/))
