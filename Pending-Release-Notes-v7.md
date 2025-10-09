@@ -1,3 +1,4 @@
+Release Date: 16th October, 2025
 ## New Features
 - Remove elasticsearch resources. ([#7188](https://github.com/inspec/inspec/pull/7188))
 - Remove podman resources. ([#7238](https://github.com/inspec/inspec/pull/7238))
