@@ -1,27 +1,21 @@
 Release Date: 17th October, 2025
 ## New Features
-- Remove elasticsearch resources. ([#7188](https://github.com/inspec/inspec/pull/7188))
-- Remove podman resources. ([#7238](https://github.com/inspec/inspec/pull/7238))
-- Cleanup MongoDB resources and documentation from InSpec. ([#7169](https://github.com/inspec/inspec/pull/7169))
-- Cleanup ibmdb2 resources from Inspec repo. ([#7190](https://github.com/inspec/inspec/pull/7190))
-- Cleanup RabbitMQ resources and documentation from InSpec. ([#7183](https://github.com/inspec/inspec/pull/7183))
-- Remove the sybase resources from core. ([#7171](https://github.com/inspec/inspec/pull/7171))
-- Remove docker resources from core. ([#7170](https://github.com/inspec/inspec/pull/7170))
-- Remove Opa resources from Inspec. ([#7314](https://github.com/inspec/inspec/pull/7314))
-- Auto-resolve gem conflicts functionality. ([#7258](https://github.com/inspec/inspec/pull/7258))
-- Implement sources handling for gem dependencies. ([#7244](https://github.com/inspec/inspec/pull/7244))
-- Implement version handling of resource pack gem via git fetcher. ([#7239](https://github.com/inspec/inspec/pull/7239))
-- Private rubygem server integration. ([#7275](https://github.com/inspec/inspec/pull/7275))
-- Resource pack fallback support. ([#7097](https://github.com/inspec/inspec/pull/7097))
-- Gem-based resource packs. ([#7096](https://github.com/inspec/inspec/pull/7096))
-- Resolve inspec config dir in habitat. ([#7342](https://github.com/inspec/inspec/pull/7342))
-- Support resource packs with vendor. ([#7355](https://github.com/inspec/inspec/pull/7355))
-- Added support to use trace level debug with log level flag. ([#7513](https://github.com/inspec/inspec/pull/7513))
+- ### Resource Modernization in InSpec 7
+
+   InSpec 7 introduces **resource modularization**, which removes multiple resource types (**Elasticsearch**, **Podman**, **MongoDB**, **IBM DB2**, **RabbitMQ**, **Sybase**, **Docker**, and **OPA**) from the InSpec core and implements a **gem-based resource pack architecture**. The new system provides automatic fallback mechanisms to dynamically install resource pack gems when resources are not found in core, ensuring backward compatibility. Enhancements include **auto-resolution of gem conflicts** ([#7258](https://github.com/inspec/inspec/pull/7258)), **dependency and source management for gem-based resources** ([#7244](https://github.com/inspec/inspec/pull/7244)), **specific version usage for gem-based resources** ([#7239](https://github.com/inspec/inspec/pull/7239)) and **vendor support** ([#7355](https://github.com/inspec/inspec/pull/7355)). Documentation updates provide **guidance and troubleshooting steps** for resource pack dependencies ([#7274](https://github.com/inspec/inspec/pull/7274), [#7278](https://github.com/inspec/inspec/pull/7278)).
+
+  This modular approach makes the InSpec core leaner while maintaining full profile compatibility and enabling independent development and delivery of future resource packs.
+- ### Licensing changes for InSpec 7
+   To use Chef InSpec 7, depending on the InSpec distribution you install, you may also need a license.
+   - Official distributions, such as the Chef Habitat package for InSpec 7, don't require a license.
+   - If you install InSpec through an undistributed package, such as the inspec gem, you must add a license.
+   You can't manually enable or disable licensing. The licensing requirements are determined by the distribution.
+
+- Private RubyGem server integration. ([#7275](https://github.com/inspec/inspec/pull/7275))
 
 ## Improvements
-- Fix type mismatch comparison. ([#7252](https://github.com/inspec/inspec/pull/7252))
-- Troubleshooting steps documentation for resource pack dependency issue. ([#7278](https://github.com/inspec/inspec/pull/7278))
-- Documentation change for gem based resource packs dependencies. ([#7274](https://github.com/inspec/inspec/pull/7274))
+- ### Enhanced Logging with Trace Level Support
+  InSpec now supports trace-level logging through the `--log-level` flag, providing the most detailed debugging traces for troubleshooting complex profile execution and resource loading issues. ([#7513](https://github.com/inspec/inspec/pull/7513))
 
 ## Bug Fixes
 - Update groups resource to use `getent` utility. ([#7290](https://github.com/inspec/inspec/pull/7290))
@@ -29,6 +23,7 @@ Release Date: 17th October, 2025
 - Improve error handling for audit_policy resource. ([#7335](https://github.com/inspec/inspec/pull/7335))
 - Waivers error handling fix. ([#7344](https://github.com/inspec/inspec/pull/7344))
 - Fix unspecified class error while running waiver file with --filter-waived-controls flag. ([#7395](https://github.com/inspec/inspec/pull/7395))
+- Fix type mismatch comparison. ([#7252](https://github.com/inspec/inspec/pull/7252))
 
 ## Dependency Updates
 - Ruby upgrade 3.4.2. ([#7380](https://github.com/inspec/inspec/pull/7380))
