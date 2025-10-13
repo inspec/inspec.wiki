@@ -35,6 +35,16 @@ We've added these features:
 
 This modular approach streamlines InSpec core, maintains full profile compatibility, and enables independent development and delivery of future resource packs.
 
+#### Resource pack availability
+
+At the time of this release, the following resource packs aren't available:
+
+- Ibmdb2
+- Sybase
+- Opa
+
+These resource packs will be made available as Ruby gems from Chef's Ruby gem server in a future release.
+
 ### Licensing changes
 
 Licensing requirements for Chef InSpec 7 depend on the distribution method:
