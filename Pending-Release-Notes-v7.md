@@ -1,4 +1,4 @@
-Release Date: 16th October, 2025
+Release Date: 17th October, 2025
 ## New Features
 - Remove elasticsearch resources. ([#7188](https://github.com/inspec/inspec/pull/7188))
 - Remove podman resources. ([#7238](https://github.com/inspec/inspec/pull/7238))
@@ -31,8 +31,8 @@ Release Date: 16th October, 2025
 - Fix unspecified class error while running waiver file with --filter-waived-controls flag. ([#7395](https://github.com/inspec/inspec/pull/7395))
 
 ## Dependency Updates
-- Update Faraday support to match Chef Infra. ([#7286](https://github.com/inspec/inspec/pull/7286))
-- Habitat package upgrade for Ruby 3.4.x - Windows. ([#7328](https://github.com/inspec/inspec/pull/7328))
+- Ruby upgrade 3.4.2. ([#7380](https://github.com/inspec/inspec/pull/7380))
+- Update Faraday middleware from `">= 0.12.2", "< 1.1"` to `"~> 1.2", ">= 1.2.1"`. ([#7286](https://github.com/inspec/inspec/pull/7286))
+- Tomlrb dependency update from `">= 1.2"` to `">= 1.3"` ([#7328](https://github.com/inspec/inspec/pull/7328))
 - Habitat package upgrade for Ruby 3.4.x - Windows. ([#7401](https://github.com/inspec/inspec/pull/7401))
 - Habitat package upgrade for Ruby 3.4.x - Linux. ([#7400](https://github.com/inspec/inspec/pull/7400))
-- Ruby upgrade 3.4.2. ([#7380](https://github.com/inspec/inspec/pull/7380))
