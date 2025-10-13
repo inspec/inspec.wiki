@@ -10,27 +10,13 @@ Release Date: 17th October, 2025
    - Official distributions, such as the Chef Habitat package for InSpec 7, don't require a license.
    - If you install InSpec through an undistributed package, such as the inspec gem, you must add a license.
    You can't manually enable or disable licensing. The licensing requirements are determined by the distribution.
-- ### SOCKS5 Kerberos Support ([#7554](https://github.com/inspec/inspec/pull/7554))
-  - Added CLI options for SOCKS proxy with Kerberos authentication (`--socks-proxy`, `--socks-version`)
-  - Support for `socks5h://` protocol
-  - Kerberos authentication support for SOCKS5 connections
-
 
 ## Improvements
 - Enhanced Logging with Trace Level Support
 
   InSpec now supports trace-level logging through the `--log-level` flag, providing the most detailed debugging traces for troubleshooting complex profile execution and resource loading issues. ([#7513](https://github.com/inspec/inspec/pull/7513))
-- Improved error handling in the `audit_policy` resource by raising a resource failure when the exit status is non-zero. This fixes issues such as `Error 0x00000057 occurred`: The parameter is incorrect on Windows clients.([#7335](https://github.com/inspec/inspec/pull/7335))
-- Updated the group’s resource to use the `getent` utility ([#7290](https://github.com/inspec/inspec/pull/7290)).
-
-  Updated the `groups` resource to retrieve group information using the getent utility instead of directly reading from the `/etc/group` file. This resolves failures when groups exist but are not listed in the `/etc/group` file.
-
 
 ## Bug Fixes
-- Fixed the `inspec check` command when running profiles with empty files or files with only comments and no tests. ([#7333](https://github.com/inspec/inspec/pull/7333))
-- Improved notifications when running a waiver with an empty waiver file. Previously, InSpec failed with an error, now it emits a warning and continues to run the profile. ([#7344](https://github.com/inspec/inspec/pull/7344))
-- Added an error notification if executing a waiver with an unsupported file type. ([#7344](https://github.com/inspec/inspec/pull/7344))
-- Fixed the `Tried to load unspecified class: Date error` error that occurred when running an InSpec profile with a waiver file containing `expiration_date` while using the `--filter-waived-controls flag`.([#7395](https://github.com/inspec/inspec/pull/7395))
 - Fixed gem version comparison type mismatch issue. ([#7252](https://github.com/inspec/inspec/pull/7252))
 
 ## Dependency Updates
