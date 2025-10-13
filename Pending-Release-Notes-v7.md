@@ -1,11 +1,11 @@
 Release Date: 17th October, 2025
 ## New Features
-- ### Resource Modernization in InSpec 7
+- ### Resource Modernization
 
    InSpec 7 introduces **resource modularization**, removing multiple resource types (Elasticsearch ([#7188](https://github.com/inspec/inspec/pull/7188)), Podman ([#7238](https://github.com/inspec/inspec/pull/7238)), MongoDB ([#7169](https://github.com/inspec/inspec/pull/7169)), IBM DB2 ([#7190](https://github.com/inspec/inspec/pull/7190)), RabbitMQ ([#7183](https://github.com/inspec/inspec/pull/7183)), Sybase ([#7171](https://github.com/inspec/inspec/pull/7171)), Docker ([#7170](https://github.com/inspec/inspec/pull/7170)), and OPA ([#7314](https://github.com/inspec/inspec/pull/7314))) from the InSpec core and implements a **gem-based resource pack architecture** ([#7096](https://github.com/inspec/inspec/pull/7096)). The new system provides automatic fallback mechanisms to dynamically install resource pack gems when resources are not found in core, ensuring backward compatibility([#7097](https://github.com/inspec/inspec/pull/7097)). Enhancements include **auto-resolution of gem conflicts** ([#7258](https://github.com/inspec/inspec/pull/7258)), **dependency and source management for gem-based resources** ([#7244](https://github.com/inspec/inspec/pull/7244)), **specific version usage for gem-based resources** ([#7239](https://github.com/inspec/inspec/pull/7239)) and **vendor support** ([#7355](https://github.com/inspec/inspec/pull/7355)). Documentation updates provide **guidance and troubleshooting steps** for resource pack dependencies ([#7274](https://github.com/inspec/inspec/pull/7274), [#7278](https://github.com/inspec/inspec/pull/7278)).
 
   This modular approach makes the InSpec core leaner while maintaining full profile compatibility and enabling independent development and delivery of future resource packs.
-- ### Licensing changes for InSpec 7
+- ### Licensing changes
    To use Chef InSpec 7, depending on the InSpec distribution you install, you may also need a license.
    - Official distributions, such as the Chef Habitat package for InSpec 7, don't require a license.
    - If you install InSpec through an undistributed package, such as the inspec gem, you must add a license.
