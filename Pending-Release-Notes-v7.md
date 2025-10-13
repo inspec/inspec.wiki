@@ -32,7 +32,7 @@ Release Date: 17th October, 2025
 
 ## Dependency Updates
 - Ruby upgrade 3.4.2. ([#7380](https://github.com/inspec/inspec/pull/7380))
-- Update Faraday middleware from `">= 0.12.2", "< 1.1"` to `"~> 1.2", ">= 1.2.1"`. ([#7286](https://github.com/inspec/inspec/pull/7286))
-- Tomlrb dependency update from `">= 1.2"` to `">= 1.3"` ([#7328](https://github.com/inspec/inspec/pull/7328))
 - Habitat package upgrade for Ruby 3.4.x - Windows. ([#7401](https://github.com/inspec/inspec/pull/7401))
 - Habitat package upgrade for Ruby 3.4.x - Linux. ([#7400](https://github.com/inspec/inspec/pull/7400))
+- Tomlrb dependency update from `">= 1.2"` to `">= 1.3"` ([#7328](https://github.com/inspec/inspec/pull/7328))
+- Update Faraday middleware from `">= 0.12.2", "< 1.1"` to `"~> 1.2", ">= 1.2.1"`. ([#7286](https://github.com/inspec/inspec/pull/7286))
