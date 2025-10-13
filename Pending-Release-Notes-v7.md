@@ -10,7 +10,7 @@ Release Date: 17th October, 2025
    - Official distributions, such as the Chef Habitat package for InSpec 7, don't require a license.
    - If you install InSpec through an undistributed package, such as the inspec gem, you must add a license.
    You can't manually enable or disable licensing. The licensing requirements are determined by the distribution.
-- SOCKS5 Kerberos Support ([#7554](https://github.com/inspec/inspec/pull/7554))
+- ### SOCKS5 Kerberos Support ([#7554](https://github.com/inspec/inspec/pull/7554))
   - Added CLI options for SOCKS proxy with Kerberos authentication (`--socks-proxy`, `--socks-version`)
   - Support for `socks5h://` protocol
   - Kerberos authentication support for SOCKS5 connections
