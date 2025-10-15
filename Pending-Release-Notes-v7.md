@@ -4,27 +4,73 @@ Release Date: October 16th, 2025
 
 ### Resource modernization
 
-We've removed several sets of resources from InSpec core and are now releasing them separately in the following resource packs:
+We've removed the following resources from InSpec core and are now releasing them separately in resource packs:
 
--  Elasticsearch ([#7188](https://github.com/inspec/inspec/pull/7188))
--  Docker ([#7170](https://github.com/inspec/inspec/pull/7170))
--  IBM DB2 ([#7190](https://github.com/inspec/inspec/pull/7190))
--  MongoDB ([#7169](https://github.com/inspec/inspec/pull/7169))
--  OPA ([#7314](https://github.com/inspec/inspec/pull/7314))
--  Podman ([#7238](https://github.com/inspec/inspec/pull/7238))
--  RabbitMQ ([#7183](https://github.com/inspec/inspec/pull/7183))
--  Sybase ([#7171](https://github.com/inspec/inspec/pull/7171))
+- docker_container
+- docker_image
+- docker_plugin
+- docker_service
+- elasticsearch
+- ibmdb2_conf
+- ibmdb2_session
+- mongodb
+- mongodb_conf
+- mongodb_session
+- opa_api
+- opa_cli
+- podman
+- podman_container
+- podman_image
+- podman_network
+- podman_pod
+- podman_volume
+- rabbitmq_config
+- sybase_conf
+- sybase_session
 
-These resource packs are released as Ruby gems and can be added as profile dependencies. For example:
+These resources are now bundled into the following resource packs:
 
+- Docker
+- Elasticsearch
+- Ibmdb2
+- MongoDB
+- OPA
+- Podman
+- RabbitMQ
+- Sybase
+
+These resource packs are released as Ruby gems and you can add these gems as a dependency in an InSpec profile. For example:
 
 ```yaml
 depends:
-  - name: inspec-ibmdb2-resources
-    gem: inspec-ibmdb2-resources
+  - name: inspec-docker-resources
+    gem: inspec-docker-resources
 ```
 
-We've added these features: 
+#### Resource pack availability
+
+At the time of this release, the following resource packs _are_ available:
+
+-  Elasticsearch 
+-  Docker 
+-  MongoDB
+-  Podman
+-  RabbitMQ
+
+At the time of this release, the following resource packs _aren't_ available:
+
+- Ibmdb2
+- OPA
+- Sybase
+
+The Ibmdb2, Sybase, and OPA resource packs will be made available as Ruby gems from Chef's Ruby gem server soon.
+If you need to use resources from these resource packs, wait until they've been made available before you upgrade to Chef InSpec 7.
+
+#### Resource pack features
+
+Modularizing these resources into separate resource packs streamlines InSpec core, maintains full profile compatibility, and enables independent development and delivery of future resource packs.
+
+We've added these features to help manage these gem-based resource packs: 
 
 - Automatic fallback to install missing resource pack gems, ensuring backward compatibility ([#7097](https://github.com/inspec/inspec/pull/7097))
 - Automatic resolution of gem conflicts ([#7258](https://github.com/inspec/inspec/pull/7258))
@@ -32,25 +78,12 @@ We've added these features:
 - Version support for gem-based resources ([#7239](https://github.com/inspec/inspec/pull/7239))
 - Support for vendoring gem-based resources ([#7355](https://github.com/inspec/inspec/pull/7355)) 
 
-
-This modular approach streamlines InSpec core, maintains full profile compatibility, and enables independent development and delivery of future resource packs.
-
-#### Resource pack availability
-
-At the time of this release, the following resource packs aren't available:
-
-- Ibmdb2
-- Sybase
-- Opa
-
-These resource packs will be made available as Ruby gems from Chef's Ruby gem server in a future release.
-
 ### Licensing changes
 
-Licensing requirements for Chef InSpec 7 depend on the distribution method:
+Licensing requirements to execute Chef InSpec 7 depend on the distribution method:
    
-- No license is required for official distributions, like the Chef Habitat package.
-- A License is required for unofficial distributions, for example, when installing with the `inspec` gem.
+- Official distributions, such as the Chef Habitat package for InSpec 7, don't require a license to execute InSpec.
+- Undistributed packages, such as the `inspec` gem, require a license to execute InSpec.
 
 Licensing is automatically managed based on the distribution and can't be manually enabled or disabled.
 
