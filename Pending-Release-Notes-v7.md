@@ -1,4 +1,4 @@
-Release Date: October 17th, 2025
+Release Date: October 16th, 2025
 
 ## New features
 
