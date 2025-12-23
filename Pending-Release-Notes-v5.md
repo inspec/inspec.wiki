@@ -11,7 +11,7 @@ Release date: January 15, 2026
 - Update ffi dependency to allow versions >= 1.16.0 and < 1.18 (train [#814](https://github.com/inspec/train/pull/814))
 - Update multi_json requirement from ~> 1.15.0 to ~> 1.18.0 ([#7647](https://github.com/inspec/inspec/pull/7647))
 ## Security Fixes
-- Updated rack to a more secure version ([#7652](https://github.com/inspec/inspec/pull/7652))
+- Upgraded rack in Omnibus from 2.2.14 to 2.2.1 ([#7652](https://github.com/inspec/inspec/pull/7652))
 - Remove old rexml bundled gems ([#7653](https://github.com/inspec/inspec/pull/7653))
 - Remove old net-imap gem ([#7654](https://github.com/inspec/inspec/pull/7654)), ([#7687](https://github.com/inspec/inspec/pull/7687))
 - Updated resolv dependency ([#7656](https://github.com/inspec/inspec/pull/7656))
