@@ -5,7 +5,7 @@ Release date: January 15, 2026
 - Added build support for RHEL 10 ([#7649](https://github.com/inspec/inspec/pull/7649))
 - Added build support for Windows 2025 ([#7659](https://github.com/inspec/inspec/pull/7659))
 - Updated documentation for SOCKS5 proxy support and Kerberos authentication CLI options ([#7510](https://github.com/inspec/inspec/pull/7510))
-- Add os detection support for Chainguard Linux distros (Wolfi and Chainguard OS) (train [#812](https://github.com/inspec/train/pull/812))
+- Added os detection support for Chainguard Linux distros (Wolfi and Chainguard OS) (train [#812](https://github.com/inspec/train/pull/812))
 ## Dependency updates
 - Upgraded ffi from `~> 1.16.0` to `>= 1.16.0`, `< 1.18` (train [#814](https://github.com/inspec/train/pull/814))
 - Upgraded multi_json in Omnibus from `1.15.0` to `1.18.0` ([#7647](https://github.com/inspec/inspec/pull/7647))
