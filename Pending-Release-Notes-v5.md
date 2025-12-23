@@ -11,9 +11,9 @@ Release date: January 15, 2026
 - Upgraded multi_json in Omnibus from `1.15.0` to `1.18.0` ([#7647](https://github.com/inspec/inspec/pull/7647))
 ## Security Fixes
 - Upgraded rack in Omnibus from 2.2.14 to 2.2.1 ([#7652](https://github.com/inspec/inspec/pull/7652))
-- Remove old rexml bundled gems ([#7653](https://github.com/inspec/inspec/pull/7653))
-- Remove old net-imap gem ([#7654](https://github.com/inspec/inspec/pull/7654)), ([#7687](https://github.com/inspec/inspec/pull/7687))
-- Updated resolv dependency ([#7656](https://github.com/inspec/inspec/pull/7656))
+- Remove rexml `< 3.4.2` from Omnibus ([#7653](https://github.com/inspec/inspec/pull/7653))
+- Remove net-imap `< 0.2.5` from Omnibus ([#7654](https://github.com/inspec/inspec/pull/7654)), ([#7687](https://github.com/inspec/inspec/pull/7687))
+- Upgraded resolv in Omnibus from `0.2.1` to `0.2.3` ([#7656](https://github.com/inspec/inspec/pull/7656))
 ## Bug Fixes
 - Fix reading/writing tar profiles issue ([#7651](https://github.com/inspec/inspec/pull/7651))
 
