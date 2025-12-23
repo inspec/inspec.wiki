@@ -15,6 +15,6 @@ Release date: January 15, 2026
 - Remove net-imap `< 0.2.5` from Omnibus ([#7654](https://github.com/inspec/inspec/pull/7654)), ([#7687](https://github.com/inspec/inspec/pull/7687))
 - Upgraded resolv in Omnibus from `0.2.1` to `0.2.3` ([#7656](https://github.com/inspec/inspec/pull/7656))
 ## Bug Fixes
-- Fix reading/writing tar profiles issue ([#7651](https://github.com/inspec/inspec/pull/7651))
+- Fixed the `uninitialized constant Gem::Package::TarWriter` error by adding the required RubyGems dependency ([#7651](https://github.com/inspec/inspec/pull/7651))
 
 
