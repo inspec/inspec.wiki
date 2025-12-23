@@ -11,8 +11,13 @@ Release date: January 15, 2026
 - Detect and identify Chainguard's linux distros, Wolfi and Chainguard OS. These were originally forked from alpine but are now independent, based on glibc amongst other things. However, like alpine and others, by default the distros use busybox for core system utilities like stat instead of coreutils, and so when train/inspec is used to gather information from these platforms, the simplified version of stat needs to be used. (train [#812](https://github.com/inspec/train/pull/812))
 ## Dependency updates
 - Update ffi dependency to allow versions >= 1.16.0 and < 1.18 ([#814](https://github.com/inspec/train/pull/814))
-- Update multi_json requirement from ~> 1.15.0 to ~> 1.18.0 ([#7647](https://github.com/inspec/train/pull/7647))
+- Update multi_json requirement from ~> 1.15.0 to ~> 1.18.0 ([#7647](https://github.com/inspec/inspec/pull/7647))
 ## Security Fixes
-- 
+- Updated rack to a more secure version ([#7652](https://github.com/inspec/inspec/pull/7652))
+- Remove old rexml bundled gems ([#7653](https://github.com/inspec/inspec/pull/7653))
+- Remove old net-imap gem ([#7654](https://github.com/inspec/inspec/pull/7654)), ([#7687](https://github.com/inspec/inspec/pull/7687))
+- Updated resolv dependency ([#7656](https://github.com/inspec/inspec/pull/7656))
+## Bug Fixes
+- Fix reading/writing tar profiles issue ([#7651](https://github.com/inspec/inspec/pull/7651))
 
 
