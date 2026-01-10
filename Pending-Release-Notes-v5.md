@@ -6,6 +6,22 @@ Release date: January 15, 2026
 - Added build support for Windows 2025 ([#7659](https://github.com/inspec/inspec/pull/7659))
 - Added os detection support for Chainguard Linux distros (Wolfi and Chainguard OS) (train [#812](https://github.com/inspec/train/pull/812))
 - Added support to allow TCPS connection to Oracle DB while using oracledb_session resource ([#7684]https://github.com/inspec/inspec/pull/7684)
+     User can use following additional parameters for TCPS connection
+       `tns_alias`: TNS alias from tnsnames.ora (recommended for TCPS/SSL connections)
+       `env`: ash of environment variables (e.g., TNS_ADMIN, LD_LIBRARY_PATH, ORACLE_HOME)
+   example:
+     `sql = oracledb_session(`
+        `user: 'my_user',`
+        `password: 'password',`
+        `tns_alias: 'MYDB_TCPS',`
+        `env: {`
+          `'TNS_ADMIN' => '/path/to/tnsnames',`
+          `'LD_LIBRARY_PATH' => '/opt/oracle/instantclient'`
+        `}`
+      `)`
+      `describe sql.query('SELECT * FROM dual').row(0).column('dummy') do`
+        `its('value') { should eq 'X' }`
+      `end`
 
 ## Dependency updates
 - Upgraded ffi from `~> 1.16.0` to `>= 1.16.0`, `< 1.18` (train [#814](https://github.com/inspec/train/pull/814))
