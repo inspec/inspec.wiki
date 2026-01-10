@@ -11,18 +11,18 @@ Release date: January 15, 2026
        `env`: ash of environment variables (e.g., TNS_ADMIN, LD_LIBRARY_PATH, ORACLE_HOME)
    
 Example:
-     `sql = oracledb_session(`
-        `user: 'my_user',`
-        `password: 'password',`
-        `tns_alias: 'MYDB_TCPS',`
-        `env: {`
-          `'TNS_ADMIN' => '/path/to/tnsnames',`
-          `'LD_LIBRARY_PATH' => '/opt/oracle/instantclient'`
-        `}`
-      `)`
-      `describe sql.query('SELECT * FROM dual').row(0).column('dummy') do`
-        `its('value') { should eq 'X' }`
-      `end`
+    `sql = oracledb_session(
+        user: 'my_user',
+        password: 'password',
+        tns_alias: 'MYDB_TCPS',
+        env: {
+          'TNS_ADMIN' => '/path/to/tnsnames',
+          'LD_LIBRARY_PATH' => '/opt/oracle/instantclient'
+        }
+      )
+      describe sql.query('SELECT * FROM dual').row(0).column('dummy') do
+        its('value') { should eq 'X' }
+      end`
 
 ## Dependency updates
 - Upgraded ffi from `~> 1.16.0` to `>= 1.16.0`, `< 1.18` (train [#814](https://github.com/inspec/train/pull/814))
