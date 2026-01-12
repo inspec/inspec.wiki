@@ -29,7 +29,7 @@ Release date: January 15, 2026
 
 ## Dependency updates
 - Upgraded `ffi` from `~> 1.16.0` to `>= 1.16.0`, `< 1.18` (train [#814](https://github.com/inspec/train/pull/814))
-- Upgraded `multi_json` in `Omnibus` from `1.15.0` to `1.18.0` ([#7647](https://github.com/inspec/inspec/pull/7647))
+- Upgraded `multi_json` in `Omnibus` to `1.18.0` ([#7647](https://github.com/inspec/inspec/pull/7647))
 ## Security Fixes
 - Upgraded the `rack` gem to 3.2.4. ([#7652](https://github.com/inspec/inspec/pull/7652))
 - Removed vulnerable bundled versions of the `rexml` gem. ([#7653](https://github.com/inspec/inspec/pull/7653))
