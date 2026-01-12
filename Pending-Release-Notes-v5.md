@@ -47,8 +47,6 @@ Release date: January 15, 2026
 ## Packaging
 We now build Mac packages for:
 - MacO2 13 ARM64
-
-We no longer build packages for:
 - MacOS 12
 
 
