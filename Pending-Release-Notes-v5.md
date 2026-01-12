@@ -39,7 +39,7 @@ Release date: January 15, 2026
 - Upgraded `aws-sdk-s3` to `~> 1.208.0` (train-aws [#588](https://github.com/inspec/train-aws/pull/588))
 - Upgraded `aws-partitions` to `~> 1.992.0` (train-aws [#588](https://github.com/inspec/train-aws/pull/588))
 - Upgraded `aws-sdk-core` to `~> 3.234.0` (train-aws [#588](https://github.com/inspec/train-aws/pull/588))
-- Pinned `connection_pool` to `>= 2.5, < 3.0` ([#7703](https://github.com/inspec/inspec/pull/7703))
+- Pinned `connection_pool` to `>= 2.5`, `< 3.0` ([#7703](https://github.com/inspec/inspec/pull/7703))
 
 ## Bug Fixes
 - Fixed the `uninitialized constant Gem::Package::TarWriter` error by adding the required dependency ([#7651](https://github.com/inspec/inspec/pull/7651))
