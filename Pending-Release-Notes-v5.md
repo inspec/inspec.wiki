@@ -45,8 +45,8 @@ Release date: January 15, 2026
 - Fixed the `uninitialized constant Gem::Package::TarWriter` error by adding the required dependency ([#7651](https://github.com/inspec/inspec/pull/7651))
 
 ## Packaging
-We now build Mac packages for:
-- MacO2 13 ARM64
-- MacOS 12
+We no longer build packages for:
+- macOS 12 x86-64
+- macOS 12 ARM64
 
 
