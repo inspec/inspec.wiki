@@ -2,7 +2,7 @@
 -
 ## Improvements
 - Added os detection support for Chainguard Linux distros (Wolfi and Chainguard OS) (train [#812](https://github.com/inspec/train/pull/812))
-- FOREPORT Updated test and dependency version in fixture to solve gem conflict issue ([#7742] (https://github.com/inspec/inspec/pull/7742))
+- FOREPORT Updated test and dependency version in fixture to solve gem conflict issue ([#7742](https://github.com/inspec/inspec/pull/7742))
 - Added support to allow TCPS connection to Oracle DB while using oracledb_session resource (([#7684](https://github.com/inspec/inspec/pull/7684))
      
         The user can use the following additional parameters for TCPS connection
