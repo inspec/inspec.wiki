@@ -26,7 +26,7 @@
         end`
 
 ## Bug fixes
--
+- Fallback logic to read OS info using cmd-only commands (train [#813](https://github.com/inspec/train/pull/813))
 ## Security fixes
 - Updated `aws-sdk-s3` to `~> 1.208.0` (train-aws [#588](https://github.com/inspec/train-aws/pull/588))
 - Updated `aws-partitions` to `~> 1.992.0` (train-aws [#588](https://github.com/inspec/train-aws/pull/588))
